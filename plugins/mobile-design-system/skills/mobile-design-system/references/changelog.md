@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.0 — 2026-12-12
+
+- Rebased the SavorAI design-system skill to the user's copied Figma file `kpvPvvOqQtILt4iRYhQqLX`.
+- Recreated the 25-variable SavorAI Light token collection and eight Inter text styles in the copied file.
+- Added a foundations specimen board and component gallery.
+- Added Button, Chip, Ingredient Row, Status Badge, Bottom Navigation Item, and Segmented Control variant families.
+- Added Search Field, Recipe Card, Nutrition Stat, Cooking Timer, Alert, and Icon Button standalone components.
+- Updated all Figma page, node, variable, text-style, variant, and component-property references to the copied file.
+- Documented that the copied file has two pages and does not include the former 55-arrow source gallery or the retired original-file node IDs.
+
+# Changelog
+
 ## 1.4.0 — 2026-12-11
 
 - Replaced the retired Mobile Design System source-file assumptions with the actual SavorAI Design System built in SaadProject.
