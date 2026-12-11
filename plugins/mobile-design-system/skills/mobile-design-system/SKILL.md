@@ -1,89 +1,94 @@
 ---
 name: mobile-design-system
-description: "v1.3.0 — Build, arrange, and review mobile UI with the Saad Design System and hand-drawn arrow assets in Figma using the Mobile Design System: component catalog, variants, typography, icons, and iOS/Android patterns. Use when creating or editing mobile screens, forms, navigation, lists, dialogs, controls, or feature sections; when building screens from a product brief or FigJam flow; or when choosing components, variants, icons, colors, and type. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, сценарии, бриф, секция экранов."
+description: "v1.4.0 — Build, arrange, and review mobile UI in Figma using the SavorAI Design System: its semantic color and layout variables, Inter text styles, Button and Chip variants, ingredient rows, input fields, recipe cards, nutrition stats, cooking timers, and bottom-navigation items. Use when creating or editing mobile screens, forms, navigation, recipe flows, cooking controls, shopping lists, or feature sections; when building from an approved product brief or FigJam flow; or when choosing SavorAI components, colors, spacing, radii, and typography. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, рецепты, сценарии, бриф, секция экранов."
 ---
 
-# Mobile Design System — Figma build rules
+# Mobile Design System — SavorAI Figma build rules
 
-Source of truth: [Mobile Design System](https://www.figma.com/design/FO2RXtdl3vBndETuFVDMEW/Untitled?node-id=0-1), file key `FO2RXtdl3vBndETuFVDMEW`.
+**Source of truth:** [SavorAI Design System](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1) in the [SaadProject Figma file](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1), file key \`WKuhCJkcZmkX24i4fvvtad\`.
 
-Default product destination: [SaadProject](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1), file key `WKuhCJkcZmkX24i4fvvtad`. It was inspected on 2026-12-11 and currently has one empty page. If the user provides another target file, use that file instead.
+**Product screens:** [SavorAI · Mobile Screens](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=8-2). **Flow arrows:** the \`_service\` page and its 55-vector gallery. **Design-system page:** \`SavorAI · Design System\`, page node \`0:1\`; foundations specimen frame \`20:2\`.
 
-Use this skill for design work in the source file and product files that consume its library. Follow the rules below; open the relevant reference file for exact keys and source values.
+The SavorAI components and variables are local to this Figma file. Work in the same file so that the component masters and variable collection resolve. This is not a published shared library. If the user chooses another target file, do not try the retired Mobile Design System source keys; explain that the SavorAI library must first be published or the work must remain in SaadProject.
 
 ## Reference files
 
 | Reference | Open when |
 |---|---|
-| [`references/keys.md`](references/keys.md) | Selecting or importing a component set, variant, or icon; need a node ID or library key. |
-| [`references/tokens.md`](references/tokens.md) | Applying brand colors, typography, shadows, materials, or checking token coverage. |
-| [`references/icons.md`](references/icons.md) | Selecting or importing an existing icon. |
-| [`references/system-audit.md`](references/system-audit.md) | Deciding whether a design-system capability actually exists or reviewing gaps. |
-| [`references/feature-flow.md`](references/feature-flow.md) | Reading a feature brief and FigJam flow, laying out a feature section, or resolving annotation conventions. |
-| [`references/arrows.md`](references/arrows.md) | Selecting and cloning hand-drawn vector arrows from the SaadProject service gallery. |
-| [`references/changelog.md`](references/changelog.md) | Reviewing or recording a skill revision. |
+| [\`references/keys.md\`](references/keys.md) | Selecting a SavorAI component set, variant, or local component; need a node ID, component key, or property name. |
+| [\`references/tokens.md\`](references/tokens.md) | Applying SavorAI colors, spacing, radii, typography, or checking variable bindings. |
+| [\`references/icons.md\`](references/icons.md) | Reusing the existing microphone artwork or checking which icon treatments are actually available. |
+| [\`references/system-audit.md\`](references/system-audit.md) | Checking current SavorAI capabilities, file-local constraints, or missing system assets. |
+| [\`references/feature-flow.md\`](references/feature-flow.md) | Reading a feature brief and FigJam flow, laying out screens, or annotating transitions. |
+| [\`references/arrows.md\`](references/arrows.md) | Selecting and cloning hand-drawn vector arrows from the \`_service\` gallery. |
+| [\`references/changelog.md\`](references/changelog.md) | Reviewing or recording a skill revision. |
 
 ## Hard rules
 
-1. **Inspect before creating.** Read the target page and `references/keys.md`. Search the existing component library before making a new element.
-2. **Use real library assets.** Import or instantiate the exact component or component-set variant. Do not redraw a library component with frames, rectangles, or text when a matching source exists.
-3. **Never detach, flatten, or replace an instance** to make a local change. Configure exposed properties. If the needed state or content is unavailable, report the gap and the closest existing option; ask before changing the source component.
-4. **Do not add speculative components.** A new system component needs a real product-screen use case, a clear semantic distinction, and evidence that it repeats on at least two screens. A one-off pattern stays local to its product screen until it repeats.
-5. **Do not invent tokens.** Do not type arbitrary HEX values, spacing values, radii, font settings, or effects into new production UI. The current source file has visual foundation boards but no local Figma variable collections or local paint/text/effect style registries exposed. Treat the boards as reference documentation, not as proof of token bindings. Reuse source-component styling unchanged. If a new element needs a token that does not exist, report the missing token instead of silently hard-coding it.
-6. **Do not claim unsupported modes exist.** Current components expose `Dark Mode` variants and some Light/Dark component families; the file does not expose a `Theme` variable collection with Light/Dark modes. Use the actual component properties that exist. Do not simulate a global mode by manually recoloring nodes.
-7. **Choose one platform and theme per screen.** This workflow is mobile-first. Use the iOS or Android family requested. Keep system bars, top app bar, navigation, switches, tabs, and content theme consistent. Do not mix platform patterns without a product requirement.
-8. **Keep control heights consistent within a row.** Button variants are 32, 40, or 48 px high. Inputs are 56 px high (80 px total in the Error example, including validation message). Do not invent an Input `Size` property; it is not present in the source set.
-9. **Use only catalogued icons.** Select from `references/icons.md`, preserve the size family, and do not redraw an existing icon. Placeholder assets are not production icons.
-10. **Use the type system, not arbitrary text, for product UI.** Prefer the documented Inter roles and source text-style references. The local text-style API currently returns no local styles; if the target file cannot resolve a real reusable style, state that gap rather than claiming a style has been applied.
-11. **Respect product context.** Do not add a component just because it exists in the library. Choose the smallest set that supports the screen's actual task and content.
-12. **Call out intentional exceptions.** If the user explicitly requests a deviation, implement it only within the request and record the deviation in the handoff.
-13. **Do not invent screens from a feature name.** Flow-driven work requires both `features/<feature-slug>/brief.md` and its linked FigJam flowchart. If either is missing, ask to run `mobile-product-brainstorm`; do not infer screens.
-14. **Keep canvas annotations separate from app UI.** Section/lane titles, screen captions, transition labels, and explanatory notes are board metadata, not product components. The current system has no `Heading`, `Note`, or `Alert` component. Use the native annotation fallback in `references/feature-flow.md`; never use it to recreate app UI.
-15. **Use the provided hand-drawn vectors for flow arrows.** The `SaadProject` `_service` page contains all 55 editable arrow assets from the user-provided Figma Community file. Clone a vector from `references/arrows.md` for each FigJam edge. These are static vector annotations, not endpoint-connected Figma Connectors. Do not create or request a FigJam connector sample.
+1. **Use SavorAI as the only UI source of truth.** Use the local assets documented in \`keys.md\` and \`tokens.md\`. Do not import components, colors, icons, or text styles from the retired Mobile Design System file.
+2. **Inspect the current Figma file before editing.** Confirm the three pages, the SavorAI variable collection, and the expected local components. If IDs have changed, resolve by component name and type on \`SavorAI · Design System\`; never guess an ID.
+3. **Prefer component instances.** Use the Button, Chip, Ingredient Row, Input Field, Recipe Card, Nutrition Stat, Cooking Timer, and Bottom Navigation Item assets where their semantics fit. Do not detach, flatten, or rebuild a matching component with raw rectangles and text.
+4. **Use exact variant values and exposed properties.** Button: \`Type=Primary/Secondary\`, \`State=Enabled/Disabled\`; Chip: \`State=Selected/Unselected\`; Ingredient Row: \`State=Unchecked/Checked\`; Bottom Navigation Item: \`State=Active/Inactive\`. Preserve the actual text property keys listed in \`keys.md\`.
+5. **Bind to SavorAI variables.** The \`SavorAI\` collection has 25 variables in one \`Light\` mode. Use semantic color names, \`space/*\`, and \`radius/*\` values from \`tokens.md\`. Do not type arbitrary HEX colors, spacing, or radii into new production UI when a matching variable exists.
+6. **Do not invent a dark theme.** The collection currently has only the \`Light\` mode. Do not create Dark variants, recolor components manually, or claim global dark-mode support.
+7. **Use the registered Inter text styles.** Apply the named styles in \`tokens.md\` rather than approximate formatting. Load the exact font family/style before changing text. Do not invent new typography roles without a repeated product need.
+8. **Respect component scope.** There is no reusable SavorAI component for a full top app bar, complete bottom-navigation container, tab container, note/alert, date picker, or camera scanner. Compose screen-specific structure around existing components, but do not promote one-off scaffolding to a system component without a repeated use case.
+9. **Be honest about icons.** The system has one generated microphone artwork frame and the product screens contain a small set of text-glyph treatments. There is not yet a formal icon component set. See \`icons.md\`; do not claim missing icons are available as reusable components.
+10. **Mobile canvas baseline:** use 375 × 812 px frames unless the brief specifies another device size. The current product uses a warm, light, editorial food-app visual language. Keep the cream canvas, forest-ink hierarchy, saffron actions, sage support colors, and restrained warning orange consistent.
+11. **Keep controls usable.** Maintain 44 px minimum touch targets for primary actions. Preserve the existing 48 px primary and secondary button height; do not shrink buttons to fit long labels. Wrap or adapt content rather than clipping it.
+12. **Do not invent screens from a feature name.** Flow-driven work requires both \`features/<feature-slug>/brief.md\` and its linked FigJam flowchart. If either is missing, ask to run \`mobile-product-brainstorm\`; do not infer the approved screen inventory.
+13. **Keep canvas annotations separate from app UI.** Section/lane titles, screen captions, transition labels, and explanatory notes are board metadata, not product components. Use native editable text with SavorAI text styles; never use annotation text as an app UI component.
+14. **Use hand-drawn vectors for flow arrows.** Clone one vector per FigJam edge from the existing 55-arrow gallery. These are static vector annotations, not endpoint-connected Figma Connectors; reposition them manually whenever screens move.
+15. **Report system gaps instead of faking them.** If the design needs a state, icon, component, theme, or token that is not documented, identify the gap and use the closest existing asset only when its semantics genuinely fit.
 
-## Source file map
+## SavorAI file map
 
-- `Page 1` contains the foundations, icon assets, and main component library in the Mobile Design System source file.
-- `sandbox` in that source file is for experiments and QA only. It currently contains `Test / Login / Light` at 375 × 812 px. **Never treat sandbox as the component or token source of truth.**
-- Component names, exact variant values, import keys, and node IDs are in `references/keys.md`.
-- `SaadProject` is the default product destination. `Page 1` is the production canvas and was empty at the last audit; `_service` contains the 55-arrow asset gallery. Its design-system search returned no Button, Input, List Cell, Heading, or Note results. Try the exact source keys in `keys.md` for product UI. If import fails, ask the user to publish/enable/share the source library; do not recreate its UI components locally.
+- \`SavorAI · Design System\` (page \`0:1\`) contains the variable-backed component masters and the \`SavorAI · Foundations & Components\` specimen board (\`20:2\`).
+- The local variable collection is \`SavorAI\` with one mode, \`Light\`. It contains 12 semantic color variables, 8 spacing variables, and 5 radius variables.
+- Registered text styles are \`display/large\`, \`heading/large\`, \`heading/medium\`, \`body/primary\`, \`body/secondary\`, \`label/eyebrow\`, \`button/label\`, and \`metric/large\`.
+- The component sets are \`Button\` (\`22:38\`), \`Chip\` (\`22:43\`), \`Ingredient Row\` (\`23:43\`), and \`Bottom Navigation Item\` (\`23:64\`). Standalone components are \`Input Field\` (\`23:44\`), \`Recipe Card\` (\`23:47\`), \`Nutrition Stat\` (\`23:51\`), and \`Cooking Timer\` (\`23:54\`).
+- \`SavorAI · Mobile Screens\` (page \`8:2\`) contains the 19 product screens. Existing screen instances of the original Button and Chip masters remain on that page; their fills, text, and borders are now bound to the SavorAI variable collection.
+- \`_service\` (page \`3:2\`) contains \`55 Hand-Drawn Arrows · Source Gallery\` (\`3:3\`). Keep the source gallery untouched.
+- The component masters are local to SaadProject and have not been published as a reusable external library. Do not assume they are importable in a different Figma file.
 
-## Component defaults and exact constraints
+## Component selection
 
-- **Button:** use `Button` with `Type=Primary` for the single main action and `Type=Secondary` for a supporting action. Choose `Size=Large`, `Medium`, or `Small` according to context. Exact source values are `Primary`, `Secondary`, and `Teritary` (source spelling, preserve it exactly); states are `Enabled`, `Pressed`, `Disabled`. Do not assume `Hover` or `Focus` variants exist.
-- **Input:** use `Input` with `Type=Textfield` or `Dropdown`, `Filled=True/False`, `State=Enabled/Pressed/Disabled/Error`, `Dark Mode=True/False`, and `Icon=True/False`. It has no size property.
-- **FAB:** use only where the product needs a floating action; source sizes are `Large` and `Medium`, with `Primary/Secondary/Teritary` type and `Enabled/Pressed/Disabled` state.
-- **Switch:** select the correct `System=iOS/Android`, `Dark Mode`, `State`, and `Value`.
-- **Navigation:** select the platform's top app bar and navigation pattern. The top app bar exposes `System`, `Style=Default/Modal`, and `Dark Mode`. Use the tab / bottom navigation variants that match the number of destinations.
-- **List Cell:** use the light/dark list-cell family and its nested left/right element patterns. Do not recreate a row from scratch to simulate a cell already in the library.
+Read [\`references/keys.md\`](references/keys.md) for exact component IDs, keys, property names, and dimensions.
 
-The Button set currently has 162 combinations and Input has 48. These are existing library facts, not a recommendation to add more permutations. Do not expand the combination count casually. Future simplification of icon visibility into Boolean properties, icon choice into Instance Swap, and theme into variables is a design-system migration task, not an automatic change during screen construction. See `references/system-audit.md`.
+- **Button:** use Primary for the single highest-emphasis action; use Secondary for supporting actions. Choose Enabled or Disabled from the actual state. Use the \`Label\` text property; keep copy short enough to fit the 48 px component.
+- **Chip:** use Selected or Unselected for dietary filters, allergies, cuisine choices, and compact preference tags. Use the \`Label\` text property.
+- **Ingredient Row:** use Unchecked or Checked for recipe ingredient checklists and shopping-list items. Set both \`Ingredient\` and \`Quantity\`.
+- **Input Field:** use for labeled ingredient entry or search. Set \`Label\` and \`Placeholder\`; this is a base component, not a variant set.
+- **Recipe Card:** use the image-led 164 × 190 px card for recommendations and saved recipes. Set \`Title\` and \`Meta\`.
+- **Nutrition Stat:** use for a single value such as kcal, protein, carbs, fat, or cook time. Set \`Value\` and \`Label\`.
+- **Cooking Timer:** use the 168 × 168 px timer for active cooking steps. Set \`Time\`; do not imply a working countdown from a static Figma component.
+- **Bottom Navigation Item:** use Active for the current destination and Inactive for other destinations. Set \`Label\`; the current icon treatment is a simple glyph, not an icon-swap property.
 
 ## Feature-flow section layout
 
-Read [`references/feature-flow.md`](references/feature-flow.md) before building a feature section.
+Read [\`references/feature-flow.md\`](references/feature-flow.md) before building a feature section.
 
-1. Read `features/<feature-slug>/brief.md`, then open the FigJam flowchart linked from its Flowchart section with the Figma `get_figjam` tool. Use the brief for content and the diagram for order and transitions.
+1. Read \`features/<feature-slug>/brief.md\`, then open the FigJam flowchart linked from its Flowchart section with the Figma \`get_figjam\` tool. Use the brief for content and the diagram for order and transitions.
 2. Check that every coded screen in the brief is a rectangle node in FigJam and every rectangle in FigJam appears in the brief. Screen codes and names must match exactly. Decisions are diamonds, not screens; starts/ends are ovals; external events are parallelograms.
-3. One feature becomes one section named `<Area> — flows`. Lay lanes top-to-bottom in user-path order, screens left-to-right within each lane, and branches in their own row under the screen where they begin.
-4. Each screen label includes `<code> · <name>` and `When: <user action>`. The action is written in the user's words, not as a system-state expression. Put explanatory notes under the screen or to its right according to the theme layout. Keep open questions in the brief, never on the canvas.
-5. Use 375 × 812 px phone frames. If the brief includes both themes, place dark on the left and light on the right; duplicate the screen and select the actual Light/Dark component variants rather than pretending a global theme mode exists. Follow the exact layout measurements in `feature-flow.md`.
-6. Preserve the same product data, names, prices, and copy across the flow unless a user action changes them. Generic placeholders are not acceptable.
-7. Use one hand-drawn vector arrow per FigJam transition. Clone the matching vector from the `55 Hand-Drawn Arrows · Source Gallery` frame on the product file's `_service` page, as described in `arrows.md`. Add the FigJam transition text as a separate native canvas label. These vector arrows are not connected to screen endpoints.
-8. When a screen is added or removed, update the brief, diagram, screen codes, `When:` labels, arrow positions, and arrow labels together. Renumber sequentially within each lane without gaps.
-9. Before handoff, verify that every flowchart screen exists in the section, every transition has one visible arrow vector and the correct label, no arrows cross a screen, labels do not overlap, and shared data is consistent. Capture a screenshot of the complete section.
+3. Use one section per feature on \`SavorAI · Mobile Screens\`. Keep screens on the 375 × 812 px baseline and arrange branches so their arrows occupy the gaps between frames.
+4. Each screen has a stable name and a caption with \`<code> · <name>\` and \`When: <user action>\`. Use the user's action words, not a system-state expression. Put explanatory notes beside or below the relevant screen. Keep open questions in the brief.
+5. Use the \`Light\` theme only unless the SavorAI system is deliberately extended. Do not generate paired Dark screens from an invented theme.
+6. Preserve the same product data, names, recipe values, and copy across the flow unless a user action changes them. Generic placeholders are not acceptable.
+7. Use one hand-drawn vector arrow per FigJam transition. Clone the matching vector from the \`55 Hand-Drawn Arrows · Source Gallery\` frame on the \`_service\` page, as described in \`arrows.md\`. Add the FigJam transition text as a separate native text label. These arrows are not connected to screen endpoints.
+8. When a screen is added or removed, update the brief, diagram, screen codes, \`When:\` labels, arrow positions, and arrow labels together. Renumber sequentially within each lane without gaps.
+9. Before handoff, verify screen/brief/diagram parity, one visible arrow per transition, correct label text, no collisions, consistent data, and no clipping. Capture a screenshot of the complete feature section.
 
 ## General workflow
 
-1. **Read the brief and inspect the target file.** Identify screen purpose, user task, target platform, theme, content, and existing page structure. Do not assume the sandbox is production evidence.
-2. **Check product reuse.** Inspect the real product screens and list repeated patterns. If a proposed pattern appears only once, keep it local unless the user explicitly asks to promote it.
-3. **Load only the relevant references.** Open `keys.md` for components, `tokens.md` for foundations, `icons.md` for icons, and `feature-flow.md` for flow composition. Avoid loading entire inventories when a focused entry is enough.
-4. **Compose from real instances.** Select exact variant properties and import keys from the catalog. Keep instances editable and nested within Auto Layout containers.
-5. **Build responsively.** Use Auto Layout for related children. Use Hug/Fill only in valid Auto Layout contexts. Keep text wrapping and longer localized labels in mind. Do not force fixed widths on content-dependent controls.
-6. **Respect the current system's limits.** If a required semantic color, spacing token, radius, type style, or state is absent, stop before inventing a replacement. Explain the gap and offer the nearest existing asset.
-7. **Validate the screen.** Check the requested platform/theme, hierarchy, real copy, long labels, alignment, control heights, clipping, touch-target legibility, and whether every component came from the correct source. Take a screenshot and fix visible problems before handoff.
-8. **Record repeated failures as rules.** Test on 5–10 representative screens (for example, form, list, table, modal, and empty state). Each repeated mistake should become one specific rule or one reference-file correction.
+1. **Read the brief and inspect the SavorAI file.** Confirm the requested platform, screen purpose, user task, theme, content, and current page structure.
+2. **Inspect product reuse.** Review the 19 existing SavorAI screens and component gallery. Reuse repeated patterns; keep genuinely one-off structures local.
+3. **Load only the relevant references.** Open \`keys.md\` for components, \`tokens.md\` for foundations, \`icons.md\` for icon limitations, and \`feature-flow.md\` for flow composition.
+4. **Compose from real instances.** Use exact component variants and text properties. Bind fills, text, borders, spacing, and radii to SavorAI variables where the component supports them.
+5. **Build responsively.** Use Auto Layout for related children. Preserve component sizing and allow labels and content to wrap. Consider long Russian, Kazakh, and English strings.
+6. **Respect the actual system limits.** There is one Light mode, no formal icon library, and no reusable note/alert component. If a needed capability is absent, call it out before using a local product-only treatment.
+7. **Validate the screen.** Check hierarchy, real copy, long labels, alignment, touch targets, clipping, variable bindings, and component source. Take a screenshot and fix visible problems before handoff.
+8. **Record repeated failures as rules.** If a missing pattern recurs across real screens, propose a specific component/token addition rather than making an isolated workaround permanent.
 
 ## Definition of done
 
-The result uses editable source components and exact supported variants; it does not use arbitrary visual substitutes or invented tokens; it matches one platform and theme; text and content do not clip; the feature section matches the approved brief and flowchart one-to-one; repeated patterns are supported by the product rather than speculation; and the final screen has been visually checked. Report missing system capabilities instead of hiding them.
+The screen uses the SavorAI component and variable system wherever a matching asset exists; it uses the registered Inter styles; it stays within the documented Light theme; its content and touch targets remain legible; and the feature section matches the approved brief and FigJam flow one-to-one. Arrows and labels are visible and do not obscure screens. Report missing capabilities rather than hiding them.
