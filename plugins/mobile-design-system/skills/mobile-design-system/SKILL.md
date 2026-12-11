@@ -1,15 +1,15 @@
 ---
 name: mobile-design-system
-description: "v1.5.0 — Build, arrange, and review mobile UI in Figma using the SavorAI Design System: its semantic color and layout variables, Inter text styles, Button and Chip variants, ingredient rows, input fields, recipe cards, nutrition stats, cooking timers, and bottom-navigation items. Use when creating or editing mobile screens, forms, navigation, recipe flows, cooking controls, shopping lists, or feature sections; when building from an approved product brief or FigJam flow; or when choosing SavorAI components, colors, spacing, radii, and typography. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, рецепты, сценарии, бриф, секция экранов."
+description: "v1.5.0 — Build, arrange, and review mobile UI in Figma using the SavorAI Design System: its semantic color, spacing and radius variables, Inter text styles, Button, Chip, Ingredient Row, Status Badge, Segmented Control, Search Field, Recipe Card, Nutrition Stat, Cooking Timer, Alert, Icon Button, and Bottom Navigation Item components. Use when creating or editing mobile screens, forms, navigation, recipe flows, cooking controls, shopping lists, or feature sections; when building from an approved product brief or FigJam flow; or when choosing SavorAI components, colors, spacing, radii, and typography. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, рецепты, сценарии, бриф, секция экранов."
 ---
 
 # Mobile Design System — SavorAI Figma build rules
 
-**Source of truth:** [SavorAI Design System](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114) in the [SaadProject Figma file](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114), file key \`kpvPvvOqQtILt4iRYhQqLX\`.
+**Source of truth:** [SavorAI Design System](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114) in the copied SavorAI Figma file(https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114), file key \`kpvPvvOqQtILt4iRYhQqLX\`.
 
-**Product screens:** [SavorAI · Mobile Screens](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=2-3978). **Flow arrows:** the \`_service\` page and its 55-vector gallery. **Design-system page:** \`SavorAI · Design System\`, page node \`0:1\`; foundations specimen frame \`20:2\`.
+**Product screens:** [SavorAI · Mobile Screens](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=2-3978). **Design-system page:** \`SavorAI · Design System\`, page node \`14:114\`; foundations specimen frame \`14:149\`; component specimen frame \`15:176\`. The copied file does not contain the former \`_service\` page or 55-vector source gallery.
 
-The SavorAI components and variables are local to this Figma file. Work in the same file so that the component masters and variable collection resolve. This is not a published shared library. If the user chooses another target file, do not try the retired Mobile Design System source keys; explain that the SavorAI library must first be published or the work must remain in SaadProject.
+The SavorAI components and variables are local to this Figma file. Work in the same file so that the component masters and variable collection resolve. This is not a published shared library. If the user chooses another target file, do not try local node IDs or assume these components are importable; explain that the SavorAI library must first be published or rebuilt in the target file.
 
 ## Reference files
 
@@ -20,14 +20,14 @@ The SavorAI components and variables are local to this Figma file. Work in the s
 | [\`references/icons.md\`](references/icons.md) | Reusing the existing microphone artwork or checking which icon treatments are actually available. |
 | [\`references/system-audit.md\`](references/system-audit.md) | Checking current SavorAI capabilities, file-local constraints, or missing system assets. |
 | [\`references/feature-flow.md\`](references/feature-flow.md) | Reading a feature brief and FigJam flow, laying out screens, or annotating transitions. |
-| [\`references/arrows.md\`](references/arrows.md) | Selecting and cloning hand-drawn vector arrows from the \`_service\` gallery. |
+| [\`references/arrows.md\`](references/arrows.md) | Understanding the flow-arrow limitations in the copied file. |
 | [\`references/changelog.md\`](references/changelog.md) | Reviewing or recording a skill revision. |
 
 ## Hard rules
 
 1. **Use SavorAI as the only UI source of truth.** Use the local assets documented in \`keys.md\` and \`tokens.md\`. Do not import components, colors, icons, or text styles from the retired Mobile Design System file.
 2. **Inspect the current Figma file before editing.** Confirm the two pages (`SavorAI · Mobile Screens` and `SavorAI · Design System`), the SavorAI variable collection, and the expected local components. If IDs have changed, resolve by component name and type on \`SavorAI · Design System\`; never guess an ID.
-3. **Prefer component instances.** Use the Button, Chip, Ingredient Row, Input Field, Recipe Card, Nutrition Stat, Cooking Timer, and Bottom Navigation Item assets where their semantics fit. Do not detach, flatten, or rebuild a matching component with raw rectangles and text.
+3. **Prefer component instances.** Use the Button, Chip, Ingredient Row, Status Badge, Segmented Control, Search Field, Recipe Card, Nutrition Stat, Cooking Timer, Alert, Icon Button, and Bottom Navigation Item assets where their semantics fit. Do not detach, flatten, or rebuild a matching component with raw rectangles and text.
 4. **Use exact variant values and exposed properties.** Button: \`Type=Primary/Secondary\`, \`State=Enabled/Disabled\`; Chip: \`State=Selected/Unselected\`; Ingredient Row: \`State=Unchecked/Checked\`; Bottom Navigation Item: \`State=Active/Inactive\`. Preserve the actual text property keys listed in \`keys.md\`.
 5. **Bind to SavorAI variables.** The \`SavorAI\` collection has 25 variables in one \`Light\` mode. Use semantic color names, \`space/*\`, and \`radius/*\` values from \`tokens.md\`. Do not type arbitrary HEX colors, spacing, or radii into new production UI when a matching variable exists.
 6. **Do not invent a dark theme.** The collection currently has only the \`Light\` mode. Do not create Dark variants, recolor components manually, or claim global dark-mode support.
@@ -54,16 +54,20 @@ The SavorAI components and variables are local to this Figma file. Work in the s
 
 ## Component selection
 
-Read [\`references/keys.md\`](references/keys.md) for exact component IDs, keys, property names, and dimensions.
+Read [`references/keys.md`](references/keys.md) for exact component IDs, keys, property names, and dimensions.
 
-- **Button:** use Primary for the single highest-emphasis action; use Secondary for supporting actions. Choose Enabled or Disabled from the actual state. Use the \`Label\` text property; keep copy short enough to fit the 48 px component.
-- **Chip:** use Selected or Unselected for dietary filters, allergies, cuisine choices, and compact preference tags. Use the \`Label\` text property.
-- **Ingredient Row:** use Unchecked or Checked for recipe ingredient checklists and shopping-list items. Set both \`Ingredient\` and \`Quantity\`.
-- **Input Field:** use for labeled ingredient entry or search. Set \`Label\` and \`Placeholder\`; this is a base component, not a variant set.
-- **Recipe Card:** use the image-led 164 × 190 px card for recommendations and saved recipes. Set \`Title\` and \`Meta\`.
-- **Nutrition Stat:** use for a single value such as kcal, protein, carbs, fat, or cook time. Set \`Value\` and \`Label\`.
-- **Cooking Timer:** use the 168 × 168 px timer for active cooking steps. Set \`Time\`; do not imply a working countdown from a static Figma component.
-- **Bottom Navigation Item:** use Active for the current destination and Inactive for other destinations. Set \`Label\`; the current icon treatment is a simple glyph, not an icon-swap property.
+- **Button:** use Primary for the single highest-emphasis action; Secondary for supporting actions. Choose Enabled or Disabled from the actual state. Use `Label#15:0`; keep copy concise within the 48 px height.
+- **Chip:** use Selected or Unselected for dietary filters, allergies, cuisine choices, and compact preference tags. Use `Label#15:5`.
+- **Ingredient Row:** use Unchecked or Checked for recipe checklists and shopping lists. Set `Ingredient#15:22` and `Quantity#15:25`; do not use the legacy unwired Label property.
+- **Status Badge:** use Success, Warning, or Neutral for concise status feedback. Set `Label#15:11`.
+- **Segmented Control:** use the First, Second, or Third option specimen when composing a segmented group. It is not a complete container. Set `Label#15:18`.
+- **Search Field:** use for recipe or pantry search. Set `Placeholder#15:28`; the component does not implement search behavior.
+- **Recipe Card:** use the 164 × 190 px image-led card for recommendations and saved recipes. Set `Title#15:29` and `Meta#15:30`; replace the neutral image placeholder with the actual recipe image.
+- **Nutrition Stat:** use for kcal, protein, carbs, fat, or cook time. Set `Value#15:31` and `Label#15:32`.
+- **Cooking Timer:** use the 168 × 168 px timer for active cooking steps. Set `Time#15:33` and `Caption#15:34`; it is a static visual, not a working countdown.
+- **Alert:** use for missing ingredients and contextual warnings. Set `Title#15:35` and `Body#15:36`.
+- **Icon Button:** use for compact icon-only actions. Set `Icon#15:37`; the slot is editable text glyph, not an icon library.
+- **Bottom Navigation Item:** use Active for the current destination and Inactive for other destinations. Set `Label#15:15`; this is one item, not a complete navigation bar.
 
 ## Feature-flow section layout
 
@@ -75,7 +79,7 @@ Read [\`references/feature-flow.md\`](references/feature-flow.md) before buildin
 4. Each screen has a stable name and a caption with \`<code> · <name>\` and \`When: <user action>\`. Use the user's action words, not a system-state expression. Put explanatory notes beside or below the relevant screen. Keep open questions in the brief.
 5. Use the \`Light\` theme only unless the SavorAI system is deliberately extended. Do not generate paired Dark screens from an invented theme.
 6. Preserve the same product data, names, recipe values, and copy across the flow unless a user action changes them. Generic placeholders are not acceptable.
-7. Use one hand-drawn vector arrow per FigJam transition. Clone the matching vector from the \`55 Hand-Drawn Arrows · Source Gallery\` frame on the \`_service\` page, as described in \`arrows.md\`. Add the FigJam transition text as a separate native text label. These arrows are not connected to screen endpoints.
+7. Use one hand-drawn vector arrow per FigJam transition. The copied file has no dedicated arrow-source gallery. Reuse only static arrows already present in the product board or add a simple native arrow annotation; do not reference old source-gallery node IDs. Add the FigJam transition text as a separate native text label.
 8. When a screen is added or removed, update the brief, diagram, screen codes, \`When:\` labels, arrow positions, and arrow labels together. Renumber sequentially within each lane without gaps.
 9. Before handoff, verify screen/brief/diagram parity, one visible arrow per transition, correct label text, no collisions, consistent data, and no clipping. Capture a screenshot of the complete feature section.
 
