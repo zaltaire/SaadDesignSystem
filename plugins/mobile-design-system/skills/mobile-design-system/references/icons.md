@@ -1,44 +1,35 @@
-# Icon catalog
+# SavorAI icon and glyph reference
 
-Source: `Components/Icons` on `Page 1` in Figma file `FO2RXtdl3vBndETuFVDMEW`. Use the exact matching icon and preserve its native size. Keys below were read from each main component, not from the visible instance on the showcase board.
+**Source of truth:** [SavorAI · Mobile Screens](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=8-2) and the local design-system components in [SavorAI · Design System](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1).
 
-## 24 px icons
+## Current icon coverage
 
-| Icon name | Main component node ID | Library key |
-|---|---:|---|
-| `24p/More 2` | `1:521` | `0f802463803d199bdd84afb2378a1eb7c9517db5` |
-| `24p/More` | `1:524` | `3b943e6eb1d239b869189f4b18278212baa67c2a` |
-| `24p/Eye Off` | `1:527` | `7f0c45c1507a005b517b6b947d27dd1ba6349122` |
-| `24p/Eye On` | `1:530` | `9d1092a07a3880ceed5204ac1a0af9d08caf488b` |
-| `24p/Tick` | `1:533` | `04c78122374d83f67b0fbb25828f10dd15499ca4` |
-| `24p/Radio Button/Filled 2` | `1:536` | `573890369b9b9d5929769e65ac632375510914c0` |
-| `24p/Support` | `1:539` | `728908b9b3feb0dae8ea9a7fa66526332741cc95` |
-| `24p/Search` | `1:542` | `2609757857876f3635788fc74d9e01ec5d3948de` |
-| `24p/Clear` | `1:545` | `d40a36a75deb86b935e3a5faf0c12ce29e0bc3e6` |
-| `24p/Cancel` | `1:548` | `70ae840abce134aefb50fa855758e2aeeab1a8bf` |
-| `24p/Chevron Up` | `1:551` | `28f6ce821a36bf380ce3d125e91e3a56984b5089` |
-| `24p/Chevron Right` | `1:554` | `3f1a7c0b4fe3109d04014a70702d57924906d7ef` |
-| `24p/Chevron Left` | `1:557` | `11c5d1c2bbb318e539907d52d77f457014e90599` |
-| `24p/Chevron Down` | `1:560` | `1673d50595d6d542e248492953ff9384aeeac00d` |
-| `24p/Arrow Up` | `1:563` | `03e1c12f3cee7d95017d1f634c646e9814348c9b` |
-| `24p/Arrow Down` | `1:566` | `f55d59711c1966682bc376d8b4688713e919b3f0` |
-| `24p/Arrow Right` | `1:569` | `78c7e77deabaa728fcbd6b2c7675ebbb6f81689b` |
-| `24p/Arrow Left` | `1:572` | `6e3bcf7cde10d98dc16844c098932019d39f1f75` |
-| `24p/Placeholder` | `1:574` | `f5274e3311cc37ac8ae0559aac8649dd5cf1772a` |
+The SavorAI file does **not** contain a formal reusable icon component set or an icon-swap property. Do not reference the retired Mobile Design System icon keys.
 
-## 16 px icons
+| Asset / treatment | Current Figma location | Type | Intended use | Limitation |
+|---|---|---|---|---|
+| Microphone | Voice input artwork slot \`11:58\`, generated artwork frame \`11:60\` | Editable vector artwork inside a frame | Voice ingredient capture | Not a component; local to the current SaadProject file |
+| Microphone, small | Active Cooking artwork slot \`11:59\`, copied artwork \`11:65\` | Editable frame/vector copy | Voice commands in cooking mode | A copy, not a variant or icon component |
+| Camera scan glyph | Recipe Generator screen | Text glyph \`▣\` | Camera/scan quick action | Text, not vector/icon component |
+| Sparkle glyph | Recipe Generator, primary action, bottom Generate action | Text glyph \`✦\` | AI generation / featured action | Text, not vector/icon component |
+| Home glyph | Bottom navigation | Text glyph \`⌂\` | Home destination | Text, not vector/icon component |
+| Search glyph | Bottom navigation | Text glyph \`⌕\` | Search destination | Text, not vector/icon component |
+| Favorite glyph | Bottom navigation and recipe hero | Text glyph \`♡\` | Saved/favorite action | Text, not vector/icon component |
+| Profile glyph | Bottom navigation | Text glyph \`◉\` | Profile destination | Text, not vector/icon component |
+| Back glyph | Screen headers | Text glyph \`‹\` | Back navigation | Text, not vector/icon component |
+| Clear glyph | Recipe Generator | Text glyph \`×\` | Clear input | Text, not vector/icon component |
 
-| Icon name | Main component node ID | Library key |
-|---|---:|---|
-| `16p/Placeholder` | `1:516` | `85e700367a1b5748e9812997e4a9e6a873094b54` |
-
-## Related component
-
-`24p/Radio Button` is a component set rather than a single icon. See `references/keys.md` for the component-set key and its `Value=False/True` variants.
+The microphone artwork frame is 48 × 48 px on Voice Input. The small cooking-mode copy is 26 × 26 px. Preserve its proportions when reusing it.
 
 ## Usage rules
 
-- Use the exact existing icon asset. Do not replace a catalogued icon with a Unicode glyph, emoji, or a hand-drawn approximation.
-- Keep 16 px assets in 16 px contexts and 24 px assets in 24 px contexts. Do not stretch one size family to imitate the other.
-- The `Placeholder` assets are scaffolding only. Do not ship them in a production screen unless the user explicitly requests a placeholder.
-- The current catalog is a small documented subset, not evidence that unlisted icons exist. If an icon is missing, report the gap and ask before adding a new asset.
+1. Reuse the microphone artwork only for microphone/voice functions and only within the current SaadProject file. It is generated vector artwork, not a published icon component.
+2. The glyphs listed above document the current visual treatment in the SavorAI screen examples. Reuse them only in the same semantic role and where the current typography supports them.
+3. Do not treat a text glyph as a vector icon, a reusable component, or an available \`INSTANCE_SWAP\` value.
+4. Do not import icons from the retired Mobile Design System catalog or invent old library keys.
+5. Do not stretch the microphone artwork non-proportionally or change its linework/color without a user request.
+6. If a new feature needs a camera, timer, shopping, nutrition, or other icon not represented here, report the gap. Add a coherent vector icon family to SavorAI as a separate design-system update before claiming it is reusable.
+
+## Current gap
+
+A future icon pass should replace the temporary text-glyph treatments with a consistent SavorAI icon family and an \`INSTANCE_SWAP\` property where repeated components need selectable icons. This is not yet implemented. Until then, keep glyph usage limited to the patterns above and avoid presenting it as a complete icon catalog.
