@@ -1,13 +1,13 @@
 ---
 name: mobile-design-system
-description: "v1.4.0 — Build, arrange, and review mobile UI in Figma using the SavorAI Design System: its semantic color and layout variables, Inter text styles, Button and Chip variants, ingredient rows, input fields, recipe cards, nutrition stats, cooking timers, and bottom-navigation items. Use when creating or editing mobile screens, forms, navigation, recipe flows, cooking controls, shopping lists, or feature sections; when building from an approved product brief or FigJam flow; or when choosing SavorAI components, colors, spacing, radii, and typography. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, рецепты, сценарии, бриф, секция экранов."
+description: "v1.5.0 — Build, arrange, and review mobile UI in Figma using the SavorAI Design System: its semantic color and layout variables, Inter text styles, Button and Chip variants, ingredient rows, input fields, recipe cards, nutrition stats, cooking timers, and bottom-navigation items. Use when creating or editing mobile screens, forms, navigation, recipe flows, cooking controls, shopping lists, or feature sections; when building from an approved product brief or FigJam flow; or when choosing SavorAI components, colors, spacing, radii, and typography. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, рецепты, сценарии, бриф, секция экранов."
 ---
 
 # Mobile Design System — SavorAI Figma build rules
 
-**Source of truth:** [SavorAI Design System](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1) in the [SaadProject Figma file](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1), file key \`WKuhCJkcZmkX24i4fvvtad\`.
+**Source of truth:** [SavorAI Design System](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114) in the [SaadProject Figma file](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114), file key \`kpvPvvOqQtILt4iRYhQqLX\`.
 
-**Product screens:** [SavorAI · Mobile Screens](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=8-2). **Flow arrows:** the \`_service\` page and its 55-vector gallery. **Design-system page:** \`SavorAI · Design System\`, page node \`0:1\`; foundations specimen frame \`20:2\`.
+**Product screens:** [SavorAI · Mobile Screens](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=2-3978). **Flow arrows:** the \`_service\` page and its 55-vector gallery. **Design-system page:** \`SavorAI · Design System\`, page node \`0:1\`; foundations specimen frame \`20:2\`.
 
 The SavorAI components and variables are local to this Figma file. Work in the same file so that the component masters and variable collection resolve. This is not a published shared library. If the user chooses another target file, do not try the retired Mobile Design System source keys; explain that the SavorAI library must first be published or the work must remain in SaadProject.
 
@@ -26,14 +26,14 @@ The SavorAI components and variables are local to this Figma file. Work in the s
 ## Hard rules
 
 1. **Use SavorAI as the only UI source of truth.** Use the local assets documented in \`keys.md\` and \`tokens.md\`. Do not import components, colors, icons, or text styles from the retired Mobile Design System file.
-2. **Inspect the current Figma file before editing.** Confirm the three pages, the SavorAI variable collection, and the expected local components. If IDs have changed, resolve by component name and type on \`SavorAI · Design System\`; never guess an ID.
+2. **Inspect the current Figma file before editing.** Confirm the two pages (`SavorAI · Mobile Screens` and `SavorAI · Design System`), the SavorAI variable collection, and the expected local components. If IDs have changed, resolve by component name and type on \`SavorAI · Design System\`; never guess an ID.
 3. **Prefer component instances.** Use the Button, Chip, Ingredient Row, Input Field, Recipe Card, Nutrition Stat, Cooking Timer, and Bottom Navigation Item assets where their semantics fit. Do not detach, flatten, or rebuild a matching component with raw rectangles and text.
 4. **Use exact variant values and exposed properties.** Button: \`Type=Primary/Secondary\`, \`State=Enabled/Disabled\`; Chip: \`State=Selected/Unselected\`; Ingredient Row: \`State=Unchecked/Checked\`; Bottom Navigation Item: \`State=Active/Inactive\`. Preserve the actual text property keys listed in \`keys.md\`.
 5. **Bind to SavorAI variables.** The \`SavorAI\` collection has 25 variables in one \`Light\` mode. Use semantic color names, \`space/*\`, and \`radius/*\` values from \`tokens.md\`. Do not type arbitrary HEX colors, spacing, or radii into new production UI when a matching variable exists.
 6. **Do not invent a dark theme.** The collection currently has only the \`Light\` mode. Do not create Dark variants, recolor components manually, or claim global dark-mode support.
 7. **Use the registered Inter text styles.** Apply the named styles in \`tokens.md\` rather than approximate formatting. Load the exact font family/style before changing text. Do not invent new typography roles without a repeated product need.
-8. **Respect component scope.** There is no reusable SavorAI component for a full top app bar, complete bottom-navigation container, tab container, note/alert, date picker, or camera scanner. Compose screen-specific structure around existing components, but do not promote one-off scaffolding to a system component without a repeated use case.
-9. **Be honest about icons.** The system has one generated microphone artwork frame and the product screens contain a small set of text-glyph treatments. There is not yet a formal icon component set. See \`icons.md\`; do not claim missing icons are available as reusable components.
+8. **Respect component scope.** There is no reusable SavorAI component for a full top app bar, complete bottom-navigation container, tab container, date picker, or camera scanner. An inline Alert component now exists for concise contextual warnings. Compose screen-specific structure around existing components, but do not promote one-off scaffolding to a system component without a repeated use case.
+9. **Be honest about icons.** The system has a reusable Icon Button with a text-glyph slot and product-specific glyph treatments. There is still no formal icon component set or icon-swap library. See \`icons.md\`; do not claim missing icons are available as reusable components.
 10. **Mobile canvas baseline:** use 375 × 812 px frames unless the brief specifies another device size. The current product uses a warm, light, editorial food-app visual language. Keep the cream canvas, forest-ink hierarchy, saffron actions, sage support colors, and restrained warning orange consistent.
 11. **Keep controls usable.** Maintain 44 px minimum touch targets for primary actions. Preserve the existing 48 px primary and secondary button height; do not shrink buttons to fit long labels. Wrap or adapt content rather than clipping it.
 12. **Do not invent screens from a feature name.** Flow-driven work requires both \`features/<feature-slug>/brief.md\` and its linked FigJam flowchart. If either is missing, ask to run \`mobile-product-brainstorm\`; do not infer the approved screen inventory.
@@ -43,13 +43,14 @@ The SavorAI components and variables are local to this Figma file. Work in the s
 
 ## SavorAI file map
 
-- \`SavorAI · Design System\` (page \`0:1\`) contains the variable-backed component masters and the \`SavorAI · Foundations & Components\` specimen board (\`20:2\`).
-- The local variable collection is \`SavorAI\` with one mode, \`Light\`. It contains 12 semantic color variables, 8 spacing variables, and 5 radius variables.
-- Registered text styles are \`display/large\`, \`heading/large\`, \`heading/medium\`, \`body/primary\`, \`body/secondary\`, \`label/eyebrow\`, \`button/label\`, and \`metric/large\`.
-- The component sets are \`Button\` (\`22:38\`), \`Chip\` (\`22:43\`), \`Ingredient Row\` (\`23:43\`), and \`Bottom Navigation Item\` (\`23:64\`). Standalone components are \`Input Field\` (\`23:44\`), \`Recipe Card\` (\`23:47\`), \`Nutrition Stat\` (\`23:51\`), and \`Cooking Timer\` (\`23:54\`).
-- \`SavorAI · Mobile Screens\` (page \`8:2\`) contains the 19 product screens. Existing screen instances of the original Button and Chip masters remain on that page; their fills, text, and borders are now bound to the SavorAI variable collection.
-- \`_service\` (page \`3:2\`) contains \`55 Hand-Drawn Arrows · Source Gallery\` (\`3:3\`). Keep the source gallery untouched.
-- The component masters are local to SaadProject and have not been published as a reusable external library. Do not assume they are importable in a different Figma file.
+- `SavorAI · Design System` (page `14:114`) contains the local `SavorAI` variable collection, registered Inter text styles, component masters, and documentation boards.
+- Foundations specimen frame: `SavorAI · Foundations & Components` (`14:149`). Component specimen frame: `SavorAI · Component Specimens` (`15:176`).
+- The local variable collection is `SavorAI` (`VariableCollectionId:14:115`) with one `Light` mode. It contains 12 semantic color variables, 8 spacing variables, and 5 radius variables.
+- Registered text styles: `display/large`, `heading/large`, `heading/medium`, `body/primary`, `body/secondary`, `label/eyebrow`, `button/label`, and `metric/large`.
+- Component sets: `Button` (`15:122`), `Chip` (`15:127`), `Ingredient Row` (`15:136`), `Status Badge` (`15:143`), `Bottom Navigation Item` (`15:150`), and `Segmented Control` (`15:157`).
+- Standalone components: `Search Field` (`15:158`), `Recipe Card` (`15:161`), `Nutrition Stat` (`15:165`), `Cooking Timer` (`15:168`), `Alert` (`15:171`), and `Icon Button` (`15:174`).
+- `SavorAI · Mobile Screens` (page `0:1`) contains the 19 product screens in `SavorAI · Product Experience` (`2:3978`) plus the presentation prototype copies and their native navigation targets.
+- All variables, styles, and components are local to this copied Figma file. They are not published as an external shared library. Do not assume they can be imported into another file until the library is published.
 
 ## Component selection
 
