@@ -1,122 +1,129 @@
-# Foundations and token inventory
+# SavorAI foundations and token reference
 
-Source: visual foundation boards on `Page 1` of Figma file `FO2RXtdl3vBndETuFVDMEW`. Values below are extracted from source sample layers. They are a **visual reference inventory**, not live Figma variable bindings.
+**Source of truth:** [SavorAI Design System](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1), page \`SavorAI · Design System\`, Figma file key \`WKuhCJkcZmkX24i4fvvtad\`. Foundation specimen frame: \`20:2\`.
 
-## Implementation status
+The values below were read from the live Figma variable collection and text-style registry on 2026-12-11. They are actual local Figma variables/styles, not visual samples.
 
-A read-only audit returned:
-- 0 local variable collections and 0 local variables.
-- 0 local paint styles, 0 local text styles, and 0 local effect styles from the Figma local-style APIs.
-- Color, typography, shadow, and blur samples are therefore documented on canvas rather than exposed as reusable token/style registries.
+## Variable collection
 
-Do not call a sample a variable or style token. Do not create new production UI by hard-coding these values. Existing component instances already carry their source fills, typography, and effects; reuse those instances unchanged. If a new component needs a color, type style, spacing, radius, or effect not represented by a reusable source asset, report the missing foundation instead of typing a raw value.
+- Collection: \`SavorAI\`
+- Collection ID: \`VariableCollectionId:20:7\`
+- Mode: \`Light\` (mode ID \`20:0\`)
+- Total: 25 variables
+- The collection has **one mode only**. Do not treat the system as having Dark Mode or a Light/Dark theme switch.
+- Color variables use scoped fills/text/strokes; spacing uses \`GAP\`; radii use \`CORNER_RADIUS\`. Keep those scopes intact.
+- Web code syntax is already stored on the variables as \`var(--savorai-...)\`; Android and iOS syntax is also present. Prefer the variable's actual code syntax instead of deriving a new name.
 
-## Color swatch inventory
+## Semantic color variables
 
-The `Light/Color/...` and `Dark/Color/...` boards expose these named swatches. Their names describe source grouping; the file does not currently map them to semantic variables such as `text/primary` or `surface/card`.
+| Variable | Hex | Intended use | Figma variable ID | Scope |
+|---|---|---|---|---|
+| \`color/canvas\` | \`#F6F3EC\` | Warm cream page/app canvas | \`VariableID:20:8\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/surface\` | \`#FFFFFF\` | Cards, fields, focused content surfaces | \`VariableID:20:9\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/surface/subtle\` | \`#FCF2C9\` | Soft warm highlight surface | \`VariableID:20:10\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/ink\` | \`#26362B\` | Primary text and dark action surfaces | \`VariableID:20:11\` | \`TEXT_FILL\` |
+| \`color/text/secondary\` | \`#6E786B\` | Supporting text, metadata, placeholders | \`VariableID:20:12\` | \`TEXT_FILL\` |
+| \`color/brand/primary\` | \`#F8D247\` | Saffron primary action and highlight | \`VariableID:20:13\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/brand/soft\` | \`#FCF2C9\` | Soft brand background and disabled surface | \`VariableID:20:14\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/sage/soft\` | \`#E8F0E0\` | Pale sage supporting surfaces | \`VariableID:20:15\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/sage/strong\` | \`#526E57\` | Supporting emphasis, active navigation, success-like cues | \`VariableID:20:16\` | \`TEXT_FILL\` |
+| \`color/border/subtle\` | \`#E3DED1\` | Soft strokes, dividers, field outlines | \`VariableID:20:17\` | \`STROKE_COLOR\` |
+| \`color/feedback/warning\` | \`#DE6E40\` | Missing ingredient / warning text and icon fill | \`VariableID:20:18\` | \`SHAPE_FILL, TEXT_FILL\` |
+| \`color/feedback/warning-soft\` | \`#FCEBDE\` | Missing ingredient and warning container surface | \`VariableID:20:19\` | \`FRAME_FILL, SHAPE_FILL\` |
 
-| Group | Swatch | Light board | Dark board |
-|---|---|---:|---:|
-| Brand / Primary | Dark | `#E0B827` | `#E0B827` |
-| Brand / Primary | Normal | `#F8D247` | `#F8D247` |
-| Brand / Primary | Light | `#FAE187` | `#FAE187` |
-| Brand / Secondary | Dark | `#1A38B2` | `#1A38B2` |
-| Brand / Secondary | Normal | `#274FF5` | `#274FF5` |
-| Brand / Secondary | Light | `#6482FF` | `#6482FF` |
-| Brand / Tertiary | Dark | `#E75527` | `#E65527` |
-| Brand / Tertiary | Normal | `#F87147` | `#F87147` |
-| Brand / Tertiary | Light | `#FF9D7E` | `#FF9D7E` |
-| Base / Primary | Dark | `#000000` | `#000000` |
-| Base / Primary | Normal | `#333232` | `#333232` |
-| Base / Primary | Light | `#555555` | `#555555` |
-| Base / Secondary | Dark | `#505050` | `#505050` |
-| Base / Secondary | Normal | `#7C7C7C` | `#7C7C7C` |
-| Base / Secondary | Light | `#ABABAB` | `#ABABAB` |
-| Base / Tertiary | Dark | `#DDDDDD` | `#DDDDDD` |
-| Base / Tertiary | Normal | `#EDEEF1` | `#EDEEF1` |
-| Base / Tertiary | Light | `#FFFFFF` | `#FFFFFF` |
-| System / Success | Dark | `#0F8849` | `#0F8849` |
-| System / Success | Normal | `#00AF54` | `#00AF54` |
-| System / Success | Light | `#24DD7D` | `#24DD7D` |
-| System / Error | Dark | `#BB2D13` | `#BB2D13` |
-| System / Error | Normal | `#E03616` | `#E03616` |
-| System / Error | Light | `#FD5839` | `#FD5839` |
+### Color usage rules
 
-The slight difference between the two `Brand/Tertiary/Dark` swatches is present in the source. Do not normalize it silently. Ask which board is canonical before consolidating the palette.
+- Use saffron \`color/brand/primary\` for the highest-emphasis action. Avoid placing multiple competing primary buttons on one screen.
+- Use \`color/ink\` for main text and dark emphasis surfaces. Use \`color/text/secondary\` for supporting content; do not reduce body text contrast just to make it look subtle.
+- Keep \`color/canvas\` as the warm page canvas; use \`color/surface\` for focused cards and inputs.
+- Reserve \`color/feedback/warning\` and \`color/feedback/warning-soft\` for missing ingredients and warnings. Do not use warning orange as a decorative brand accent.
+- The subtle surface and soft brand variables share the same hex value. Keep the separate semantic names; their role is different even though the current color is the same.
+- Do not create new semantic color roles by copying a nearby raw color. Propose a token only when a real product screen needs a role that is absent.
 
-## Typography samples
+## Spacing variables
 
-Typeface: **Inter**. Exact font style labels include `Light`, `Regular`, `Medium`, `Semi Bold`, and `Bold`. Preserve `Semi Bold` with a space.
+The system uses a 4 px base rhythm. Variable scopes are \`GAP\`.
 
-| Sample | Font style | Size | Line height | Letter spacing | Source text node |
+| Variable | Value | Figma variable ID |
+|---|---:|---|
+| \`space/1\` | 4 px | \`VariableID:20:20\` |
+| \`space/2\` | 8 px | \`VariableID:20:21\` |
+| \`space/3\` | 12 px | \`VariableID:20:22\` |
+| \`space/4\` | 16 px | \`VariableID:20:23\` |
+| \`space/6\` | 24 px | \`VariableID:20:24\` |
+| \`space/8\` | 32 px | \`VariableID:20:25\` |
+| \`space/10\` | 40 px | \`VariableID:20:26\` |
+| \`space/12\` | 48 px | \`VariableID:20:27\` |
+
+Use the nearest documented spacing variable for Auto Layout gaps and padding. Do not introduce undocumented values to compensate for poor layout.
+
+## Radius variables
+
+Variable scopes are \`CORNER_RADIUS\`.
+
+| Variable | Value | Figma variable ID | Typical SavorAI use |
+|---|---:|---|---|
+| \`radius/sm\` | 8 px | \`VariableID:20:28\` | Small control details |
+| \`radius/md\` | 12 px | \`VariableID:20:29\` | Fields and compact surfaces |
+| \`radius/card\` | 16 px | \`VariableID:20:30\` | Cards and larger containers |
+| \`radius/pill\` | 24 px | \`VariableID:20:31\` | Primary buttons and pill controls |
+| \`radius/full\` | 999 px | \`VariableID:20:32\` | Fully rounded/circular surfaces |
+
+Prefer the radius already used by the relevant component master. Do not override an instance to make it visually approximate a different component.
+
+## Typography styles
+
+Typeface: **Inter**. All eight styles are registered Figma text styles in the local file. Apply by style name; do not recreate them with near-match manual values.
+
+| Text style | Font | Size | Line height | Letter spacing | Text style ID |
 |---|---|---:|---:|---:|---|
-| H1 | Light 300 | 93 px | Auto | -1.5 px | `1:480` |
-| H2 | Light 300 | 58 px | Auto | -0.5 px | `1:481` |
-| H3 | Regular 400 | 46 px | Auto | 0 px | `1:482` |
-| H4 | Regular 400 | 33 px | Auto | +0.25 px | `1:483` |
-| H5 | Regular 400 | 23 px | Auto | 0 px | `1:484` |
-| H6 | Medium 500 | 19 px | Auto | +0.15 px | `1:485` |
-| S1 | Regular 400 | 15 px | Auto | +0.15 px | `1:488` |
-| S2 | Medium 500 | 13 px | Auto | +0.1 px | `1:489` |
-| P1 | Regular 400 | 15 px | Auto | +0.5 px | `1:492` |
-| P2 | Regular 400 | 13 px | Auto | +0.25 px | `1:493` |
-| B1 | Bold 700 | 16 px | 24 px | 0 px | `1:496` |
-| B2 | Semi Bold 600 | 14 px | 24 px | 0 px | `1:497` |
-| B3 | Semi Bold 600 | 12 px | 24 px | 0 px | `1:498` |
-| L1 | Semi Bold 600 | 15 px | Auto | 0 px | `1:501` |
-| L2 | Semi Bold 600 | 10 px | 16 px | 0 px | `1:502` |
+| \`display/large\` | Bold | 32 px | 40 px | 0 px | \`S:3f8f8f30c4830885e3034b2868bd7663c16a84b4,\` |
+| \`heading/large\` | Bold | 24 px | 32 px | 0 px | \`S:9fabb80bdb864630e73d1a8502ef05ece56dc0b3,\` |
+| \`heading/medium\` | Bold | 18 px | 26 px | 0 px | \`S:4245be50343139e4c77624dd886dc8ccf848a882,\` |
+| \`body/primary\` | Regular | 14 px | 20 px | 0 px | \`S:67facaa0f9e54575a7a2be12947516ce4fca439d,\` |
+| \`body/secondary\` | Regular | 12 px | 18 px | 0 px | \`S:d5179b42297da3903d47aa6127c9aa55856da88e,\` |
+| \`label/eyebrow\` | Semi Bold | 11 px | 16 px | 0 px | \`S:887a9e007a36a818e9eb6b03432c32792ef57f5e,\` |
+| \`button/label\` | Semi Bold | 15 px | 20 px | 0 px | \`S:1d0d77628923599651ef8ddbaaf0ad5e6709a557,\` |
+| \`metric/large\` | Bold | 24 px | 30 px | 0 px | \`S:e78ed211195abb073bf888f517b3415dd988bf11,\` |
 
-These `textStyleId` values were read from styled sample text nodes; they do not prove that a local text-style registry is available. Resolve the style in the target file before claiming it was applied. The guide recommends consolidating a product type ramp to roughly 6–9 role-based styles after reviewing real screens; do not delete or merge the existing samples without approval.
+### Typography usage
 
-## Shadow samples
+- \`display/large\`: brand/page-level display text, used sparingly.
+- \`heading/large\`: major screen title.
+- \`heading/medium\`: section headings and compact hero titles.
+- \`body/primary\`: primary explanatory copy, recipe instructions, and form content.
+- \`body/secondary\`: supporting copy, helper text, ingredient quantities, and canvas notes.
+- \`label/eyebrow\`: uppercase section labels, categories, and metadata labels.
+- \`button/label\`: button text; keep button labels concise.
+- \`metric/large\`: dominant calories, timer values, or nutrition figures.
 
-The `Effects/Light` board shows four drop shadows. Each uses black at approximately 16% opacity, zero spread, and a Y offset equal to half the blur radius.
+For Figma text updates, load the exact font name/style first. Preserve the style registry; do not create a duplicate style with a different name.
 
-| Sample | Blur radius | Offset X | Offset Y | Spread | Color opacity |
-|---|---:|---:|---:|---:|---|
-| `8` | 8 px | 0 px | 4 px | 0 | 16% black |
-| `16` | 16 px | 0 px | 8 px | 0 | 16% black |
-| `32` | 32 px | 0 px | 16 px | 0 | 16% black |
-| `64` | 64 px | 0 px | 32 px | 0 | 16% black |
+## Component geometry references
 
-## Background blur samples
+Component dimensions below are the values of current local masters, not a requirement to stretch every instance:
 
-Each material sample uses `BACKGROUND_BLUR` radius 30 px. Fill opacity differs:
+| Component | Base dimensions | Notes |
+|---|---:|---|
+| Button variants | 260 × 48 px | Primary/Secondary; Enabled/Disabled; text property |
+| Chip variants | 112 × 34 px | Selected/Unselected |
+| Ingredient Row variants | 335 × 44 px | Checked/Unchecked; ingredient and quantity text |
+| Input Field | 335 × 67.4 px | Label + placeholder; base component |
+| Recipe Card | 164 × 190 px | 164 × 118 px image region; title and metadata |
+| Nutrition Stat | 67 × 48 px | Value + label |
+| Cooking Timer | 168 × 168 px | Circular timer face; editable time text |
+| Bottom Navigation Item | 64 × 54 px | Active/Inactive; label text; current glyph treatment |
 
-| Sample | Fill opacity | Blur radius |
-|---|---:|---:|
-| Thick | 93% | 30 px |
-| Regular | 80% | 30 px |
-| Thin | 65% | 30 px |
-| Ultrathin | 43% | 30 px |
+Use the component's native Auto Layout and component properties instead of forcing a replacement geometry.
 
-These are visual examples, not published effect styles. Do not apply them as raw effects to new production elements until corresponding reusable effect styles/tokens are available or the user explicitly approves the temporary treatment.
+## Effects and themes
 
-## Measured component geometry
+- No SavorAI effect-style registry or shadow variables were created in this design-system pass. Do not add a new shadow or blur by typing arbitrary effect values. Reuse a visual treatment already carried by a component or leave the surface flat.
+- Only the \`Light\` mode exists in the \`SavorAI\` collection. There is no Dark mode, alternate semantic palette, or automatic theme switch.
+- The food photography and onboarding illustrations are screen assets, not color/effect tokens.
 
-| Element | Measured source geometry | Notes |
-|---|---|---|
-| Main Button Large | 48 px high | Width depends on content; reference base uses 32 px horizontal padding, 12 px vertical padding, 8 px icon/text gap, 24 px radius. |
-| Main Button Medium | 40 px high | Reference base uses 32 px horizontal padding, 12 px vertical padding, 8 px icon/text gap, 24 px radius. |
-| Main Button Small | 32 px high | Reference base uses 16 px horizontal padding, 12 px vertical padding, 8 px gap, 24 px radius. |
-| Input | 56 px high | Error example is 80 px total with a 16 px validation row and 8 px gap. |
-| Segmented Control | 343 × 36 px | Sample uses 2 px inset and 8 px radius. |
-| iOS status bar | 375 × 44 px | Native reference frame. |
-| iOS top app bar | 375 × 88 px | Default sample. |
-| Android top app bar | 360 × 80 px | Default sample. |
-| List Cell | 375 × 56 px | Light/dark examples. |
+## Applying a variable
 
-Geometry above is measured from examples, not a formal spacing-token scale. Use the native component's Auto Layout and sizing behavior instead of forcing every instance to these sample dimensions.
+Resolve the named variable in the \`SavorAI\` collection and bind it to the relevant property. In Figma Plugin API, use \`figma.variables.setBoundVariableForPaint(paint, "color", variable)\` for a supported SOLID paint and assign the returned paint to \`fills\` or \`strokes\`. For spacing/radius numeric properties, use \`node.setBoundVariable(property, variable)\` only where the property scope and layout context support it.
 
-## Recommended token architecture (not yet implemented)
-
-The Claude guide's target architecture is:
-
-1. `Primitives` collection: raw palette values, not used directly by product components.
-2. `Theme` collection: semantic roles with `Light` and `Dark` modes, aliasing primitives (for example `text/primary`, `text/secondary`, `surface/page`, `surface/card`, `border/default`, `accent/default`, and `status/error`). Use only roles required by real product screens.
-3. A future `Platform` collection only if the product demonstrably needs different numeric values for Mobile/Desktop.
-4. Specific scopes and useful descriptions on every variable. Text-fill variables should be scoped to text; fills to frame/shape fill; spacing to gap/size properties. Avoid unrestricted `ALL_SCOPES` by default.
-5. Semantic text styles, a 4 px-based spacing scale (guide examples: 4, 8, 12, 16, 24, 32, 48), and a small role-based radius scale. Define concrete values only after reviewing real product screens; these are guide recommendations, not current source tokens.
-6. Test normal text/background pairs for at least 4.5:1 contrast and check long real strings in every product language.
-
-Do not create these collections or refactor source components as part of ordinary screen work. Treat them as an explicit design-system improvement task requiring product evidence and user approval.
+Do not bind a variable with an incompatible scope or resolved type. If a property cannot be bound, report the limitation; do not claim the component is token-bound.
