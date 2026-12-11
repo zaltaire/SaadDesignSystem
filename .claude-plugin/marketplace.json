@@ -1,6 +1,6 @@
 {
   "name": "SaadDesignSystem",
-  "description": "Claude Code plugin for product brainstorming and mobile Figma design with the Saad Design System.",
+  "description": "Claude Code plugin for product brainstorming, FigJam screen flows, hand-drawn flow arrows, and mobile Figma design with the Saad Design System.",
   "owner": {
     "name": "zaltaire"
   },
@@ -8,7 +8,7 @@
     {
       "name": "mobile-design-system",
       "source": "./plugins/mobile-design-system",
-      "description": "Includes mobile-product-brainstorm (idea to brief and FigJam flow) and mobile-design-system (approved flow to mobile Figma screens)."
+      "description": "Includes mobile-product-brainstorm (idea to brief and FigJam flow) and mobile-design-system (approved flow to mobile Figma screens using the 55-arrow gallery)."
     }
   ]
 }

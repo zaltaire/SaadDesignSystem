@@ -1,7 +1,7 @@
 {
   "name": "mobile-design-system",
-  "description": "Mobile product workflow for Figma: brainstorming, feature briefs, FigJam screen flows, and consistent mobile UI from the Saad Design System.",
-  "version": "1.2.0",
+  "description": "Mobile product workflow for Figma: brainstorming, feature briefs, FigJam screen flows, reusable hand-drawn flow arrows, and consistent mobile UI from the Saad Design System.",
+  "version": "1.3.0",
   "author": {
     "name": "zaltaire"
   },

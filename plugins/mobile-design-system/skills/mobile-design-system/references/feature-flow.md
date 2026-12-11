@@ -1,26 +1,37 @@
 # Feature-flow layout and SaadProject setup
 
-This reference adapts the supplied “From idea to layout” guide to the actual Mobile Design System and the target Figma file.
+This reference adapts the supplied “From idea to layout” guide to the actual Mobile Design System, the target Figma file, and the user's supplied hand-drawn arrow library.
 
 ## Product file audit
 
 Default target: [SaadProject](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1), file key `WKuhCJkcZmkX24i4fvvtad`.
 
 Inspected 2026-12-11:
-- One top-level page, `Page 1`.
-- The page has zero canvas children; no screen frames, local components, or connector sample exist yet.
+- `Page 1` is the production canvas and currently has no product screen frames.
+- `_service` contains the frame `55 Hand-Drawn Arrows · Source Gallery` with 55 editable vector copies and 55 visible source labels. The gallery was imported from the user's supplied community file.
+- The gallery contains editable SVG vector groups/paths, not `CONNECTOR` nodes.
 - A design-system search in this file returned no results for `Button`, `Input`, `List Cell`, `Heading`, or `Note`.
 - The current Mobile Design System source file is separate: [Mobile Design System](https://www.figma.com/design/FO2RXtdl3vBndETuFVDMEW/Untitled?node-id=0-1). Its exact component keys are in the parent skill's `references/keys.md`.
 
 Before building app UI in SaadProject, try importing the known source component keys. If access/import fails, ask the user to publish, enable, or share the Mobile Design System library with this product file. Do not recreate Button/Input/List Cell or other app UI from raw shapes.
 
+## Hand-drawn arrow source
+
+Source: [55 Hand Drawn Arrows · Figma Community](https://www.figma.com/design/fC0Xyfi5xvYVcQ2Rndpx1n/55-Hand-Drawn-Arrows--Community-?node-id=0-1).
+
+The 55 editable SVG vector assets are already copied into:
+- Product page: `_service` (page node `3:2`).
+- Gallery frame: `55 Hand-Drawn Arrows · Source Gallery` (node `3:3`).
+
+Each vector name records its source group and original source node ID. Use `references/arrows.md` for recommended assets and the cloning pattern. Keep the source gallery untouched; clone assets into feature sections. These are static vector annotations, not dynamically connected Figma connectors.
+
 ## Annotation component choice
 
 The guide names `Heading` for labels and an `Alert`/`Note` component for explanatory notes. Neither component was found in the target file or available design-system search results. Chosen fallback:
 
-- Use native editable Figma text nodes for the section title, lane titles, screen captions, and `When:` lines.
+- Use native editable Figma text nodes for the section title, lane titles, screen captions, `When:` lines, transition labels, and notes.
 - Use native editable text in a plain, no-fill annotation frame for notes. Do not invent a note-card fill, shadow, or border token.
-- Use the documented Inter samples from `tokens.md` as local annotation measurements only: H6 (Inter Medium, 19 px) for the section/lane headings; S1 (Inter Regular, 15 px) for screen captions; P2 (Inter Regular, 13 px) for notes. These are visual samples, not registered text styles in the source file. Do not claim they are bound to reusable styles.
+- Use the documented Inter samples from `tokens.md` as local annotation measurements only: H6 (Inter Medium, 19 px) for the section/lane headings; S1 (Inter Regular, 15 px) for screen captions; P2 (Inter Regular, 13 px) for notes and transition labels. These are visual samples, not registered text styles in the source file. Do not claim they are bound to reusable styles.
 - These native annotations are Figma-canvas metadata, not app UI. Never use them in place of a product component or promote them into the published library without a separate design-system task.
 - If the user later provides real Heading/Note components, switch to those components and remove the fallback.
 
@@ -67,8 +78,8 @@ The source guide gives desktop measurements too, but this skill is intentionally
 | Diamond | System condition or decision | No screen frame and no screen code; preserve its effect in the flow arrows/notes only if needed. |
 | Oval | Start or end of a scenario | No screen frame. |
 | Parallelogram | External event such as push, SMS, email | No app screen unless the brief explicitly says opening it changes the app screen; then represent the destination screen as its own coded rectangle. |
-| Labeled edge | User action | One connector with the same action text. |
-| Unlabeled system edge | Automatic/system transition | One connector with no action label. |
+| Labeled edge | User action | One cloned hand-drawn vector arrow plus a separate text label copied exactly from FigJam. |
+| Unlabeled system edge | Automatic/system transition | One cloned hand-drawn vector arrow with no label. |
 
 A screen code is the lane letter plus the sequential step number (A1, A2, B1). It is the shared identifier in the brief, FigJam, and Figma. When screens change, update all three artifacts together; keep codes sequential within each lane with no gaps.
 
@@ -78,7 +89,7 @@ A screen code is the lane letter plus the sequential step number (A1, A2, B1). I
 2. `features/<feature-slug>/brief.md` exists and links to the FigJam board.
 3. The FigJam node list has been read with `get_figjam`; its screens and edges match the brief.
 4. Product UI source components can be imported from the Mobile Design System library.
-5. A connector sample has been copied into the `_service` page in SaadProject. If that page or connector is missing, request the one-time setup described in `arrows.md`.
+5. The `_service` page contains `55 Hand-Drawn Arrows · Source Gallery`. This is already set up in SaadProject; if it is missing, restore the relevant vector assets from the user-provided arrow source described in `arrows.md`.
 6. The correct platform (iOS or Android), theme(s), and UI language(s) are recorded in the brief.
 
 Do not start laying out frames while any required precondition is missing.

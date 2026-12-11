@@ -1,12 +1,20 @@
 # Changelog
 
+## 1.3.0 — 2026-12-11
+
+- Replaced the temporary FigJam connector requirement with the user-provided 55 Hand Drawn Arrows Community vector set.
+- Imported all 55 assets as editable SVG vector copies into the SaadProject `_service` page and added visible source-ID labels.
+- Updated feature-flow rules to use one static vector per FigJam edge with a separate editable text label; documented the non-connected nature of these arrows and visual QA requirements.
+- Added recommended right, left, up, down, diagonal, and expressive arrow choices with source/local Figma node IDs.
+- Removed the one-time manual FigJam-connector copy/paste setup.
+
 ## 1.2.0 — 2026-12-11
 
 - Added the `mobile-product-brainstorm` skill with one-question-at-a-time discovery, five-option divergence, assumption testing, approval-gated screen inventory, feature brief output, and editable FigJam flowcharts.
 - Added a brief template and Mermaid/FigJam flow rules with stable screen codes.
-- Extended `mobile-design-system` to consume the approved brief and FigJam flow, arrange one feature per section, and validate screen/connector parity.
-- Added feature-flow layout and connector-cloning references.
-- Inspected the SaadProject destination file. It is blank; documented the required library access and one-time connector setup.
+- Extended `mobile-design-system` to consume the approved brief and FigJam flow, arrange one feature per section, and validate screen/arrow parity.
+- Added feature-flow layout and hand-drawn vector-arrow references.
+- Inspected the SaadProject destination file. It is blank; documented the required library access and hand-drawn vector arrow source setup.
 - Chose native Figma text annotations for section metadata because no Heading or Note/Alert components were available. Kept this exception out of app UI.
 
 ## 1.1.0 — 2026-12-11

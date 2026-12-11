@@ -1,6 +1,6 @@
 ---
 name: mobile-design-system
-description: "v1.2.0 — Build, arrange, and review mobile UI in Figma using the Mobile Design System: component catalog, variants, typography, icons, and iOS/Android patterns. Use when creating or editing mobile screens, forms, navigation, lists, dialogs, controls, or feature sections; when building screens from a product brief or FigJam flow; or when choosing components, variants, icons, colors, and type. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, сценарии, бриф, секция экранов."
+description: "v1.3.0 — Build, arrange, and review mobile UI with the Saad Design System and hand-drawn arrow assets in Figma using the Mobile Design System: component catalog, variants, typography, icons, and iOS/Android patterns. Use when creating or editing mobile screens, forms, navigation, lists, dialogs, controls, or feature sections; when building screens from a product brief or FigJam flow; or when choosing components, variants, icons, colors, and type. Also trigger for макеты, мобильный интерфейс, компоненты, флоу, сценарии, бриф, секция экранов."
 ---
 
 # Mobile Design System — Figma build rules
@@ -20,7 +20,7 @@ Use this skill for design work in the source file and product files that consume
 | [`references/icons.md`](references/icons.md) | Selecting or importing an existing icon. |
 | [`references/system-audit.md`](references/system-audit.md) | Deciding whether a design-system capability actually exists or reviewing gaps. |
 | [`references/feature-flow.md`](references/feature-flow.md) | Reading a feature brief and FigJam flow, laying out a feature section, or resolving annotation conventions. |
-| [`references/arrows.md`](references/arrows.md) | Setting up, finding, or cloning the FigJam connector sample. |
+| [`references/arrows.md`](references/arrows.md) | Selecting and cloning hand-drawn vector arrows from the SaadProject service gallery. |
 | [`references/changelog.md`](references/changelog.md) | Reviewing or recording a skill revision. |
 
 ## Hard rules
@@ -38,14 +38,15 @@ Use this skill for design work in the source file and product files that consume
 11. **Respect product context.** Do not add a component just because it exists in the library. Choose the smallest set that supports the screen's actual task and content.
 12. **Call out intentional exceptions.** If the user explicitly requests a deviation, implement it only within the request and record the deviation in the handoff.
 13. **Do not invent screens from a feature name.** Flow-driven work requires both `features/<feature-slug>/brief.md` and its linked FigJam flowchart. If either is missing, ask to run `mobile-product-brainstorm`; do not infer screens.
-14. **Keep canvas annotations separate from app UI.** Section/lane titles, screen captions, and explanatory notes are board metadata, not product components. The current system has no `Heading`, `Note`, or `Alert` component. Use the native annotation fallback in `references/feature-flow.md`; never use it to recreate app UI.
+14. **Keep canvas annotations separate from app UI.** Section/lane titles, screen captions, transition labels, and explanatory notes are board metadata, not product components. The current system has no `Heading`, `Note`, or `Alert` component. Use the native annotation fallback in `references/feature-flow.md`; never use it to recreate app UI.
+15. **Use the provided hand-drawn vectors for flow arrows.** The `SaadProject` `_service` page contains all 55 editable arrow assets from the user-provided Figma Community file. Clone a vector from `references/arrows.md` for each FigJam edge. These are static vector annotations, not endpoint-connected Figma Connectors. Do not create or request a FigJam connector sample.
 
 ## Source file map
 
 - `Page 1` contains the foundations, icon assets, and main component library in the Mobile Design System source file.
 - `sandbox` in that source file is for experiments and QA only. It currently contains `Test / Login / Light` at 375 × 812 px. **Never treat sandbox as the component or token source of truth.**
 - Component names, exact variant values, import keys, and node IDs are in `references/keys.md`.
-- `SaadProject` is the default product destination. It currently has no on-canvas components and its design-system search returned no Button, Input, List Cell, Heading, or Note results. Try the exact source keys in `keys.md` for product UI. If import fails, ask the user to publish/enable/share the source library; do not recreate its UI components locally.
+- `SaadProject` is the default product destination. `Page 1` is the production canvas and was empty at the last audit; `_service` contains the 55-arrow asset gallery. Its design-system search returned no Button, Input, List Cell, Heading, or Note results. Try the exact source keys in `keys.md` for product UI. If import fails, ask the user to publish/enable/share the source library; do not recreate its UI components locally.
 
 ## Component defaults and exact constraints
 
@@ -68,9 +69,9 @@ Read [`references/feature-flow.md`](references/feature-flow.md) before building 
 4. Each screen label includes `<code> · <name>` and `When: <user action>`. The action is written in the user's words, not as a system-state expression. Put explanatory notes under the screen or to its right according to the theme layout. Keep open questions in the brief, never on the canvas.
 5. Use 375 × 812 px phone frames. If the brief includes both themes, place dark on the left and light on the right; duplicate the screen and select the actual Light/Dark component variants rather than pretending a global theme mode exists. Follow the exact layout measurements in `feature-flow.md`.
 6. Preserve the same product data, names, prices, and copy across the flow unless a user action changes them. Generic placeholders are not acceptable.
-7. Use one connector per flowchart transition, with the same label. Clone the connector sample from the product file's `_service` page as described in `arrows.md`. If the sample is missing, stop and ask the user to paste one from FigJam; do not attempt to create connectors from scratch.
-8. When a screen is added or removed, update the brief, diagram, screen codes, `When:` labels, and all affected connectors together. Renumber sequentially within each lane without gaps.
-9. Before handoff, verify that every flowchart screen exists in the section, every transition has one matching connector, no arrows cross a screen, labels do not overlap, and shared data is consistent. Capture a screenshot of the complete section.
+7. Use one hand-drawn vector arrow per FigJam transition. Clone the matching vector from the `55 Hand-Drawn Arrows · Source Gallery` frame on the product file's `_service` page, as described in `arrows.md`. Add the FigJam transition text as a separate native canvas label. These vector arrows are not connected to screen endpoints.
+8. When a screen is added or removed, update the brief, diagram, screen codes, `When:` labels, arrow positions, and arrow labels together. Renumber sequentially within each lane without gaps.
+9. Before handoff, verify that every flowchart screen exists in the section, every transition has one visible arrow vector and the correct label, no arrows cross a screen, labels do not overlap, and shared data is consistent. Capture a screenshot of the complete section.
 
 ## General workflow
 

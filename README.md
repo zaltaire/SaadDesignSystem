@@ -3,7 +3,7 @@
 A Claude Code plugin marketplace for the Saad mobile product workflow. It contains two coordinated skills:
 
 - `mobile-product-brainstorm`: turns a product idea into an approved feature brief and an editable FigJam screen flow.
-- `mobile-design-system`: builds the approved mobile screens in Figma using the Mobile Design System library and lays them out as a feature section.
+- `mobile-design-system`: builds the approved mobile screens in Figma using the Mobile Design System library and lays them out as a feature section using the supplied hand-drawn arrow assets.
 
 ## Install in Claude Code
 
@@ -51,13 +51,15 @@ plugins/
                 └── flow-rules.md
 ```
 
-## Product Figma file
+## Product Figma file and arrow library
 
 Default destination: [SaadProject](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1).
 
-The file was inspected on 2026-12-11 and contains one empty page. Before building app screens, make sure the Mobile Design System library is published/enabled and available to the product file. The first feature layout also needs one connector copied manually from FigJam to a utility page named `_service`. See the `feature-flow.md` and `arrows.md` references.
+The product file now has a `_service` page containing the `55 Hand-Drawn Arrows · Source Gallery` frame. All 55 assets were copied as editable vector paths from the user-provided [55 Hand Drawn Arrows Community file](https://www.figma.com/design/fC0Xyfi5xvYVcQ2Rndpx1n/55-Hand-Drawn-Arrows--Community-?node-id=0-1). The design skill clones vectors from this gallery and positions them between screens; it does not use endpoint-connected Figma Connectors. No manual FigJam arrow copy/paste is required.
 
-Canvas-only labels and notes use native text because the source library did not expose dedicated Heading or Note/Alert components. This fallback is for Figma section annotations only, never product UI.
+The production `Page 1` was empty during the audit. Before building app screens, make sure the Mobile Design System library is published/enabled and available to the product file. See `feature-flow.md` and `arrows.md`.
+
+Canvas-only labels, notes, and transition captions use native text because the source library did not expose dedicated Heading or Note/Alert components. This fallback is for Figma section annotations only, never product UI.
 
 ## Update the plugin
 
