@@ -1,13 +1,14 @@
 {
   "name": "mobile-design-system",
-  "description": "Mobile product workflow for Figma: brainstorming, feature briefs, FigJam screen flows, reusable hand-drawn flow arrows, and consistent mobile UI from the Saad Design System.",
-  "version": "1.3.0",
+  "description": "Mobile product workflow for Figma: product brainstorming, feature briefs, FigJam screen flows, SavorAI design tokens and components, and hand-drawn flow arrows.",
+  "version": "1.4.0",
   "author": {
     "name": "zaltaire"
   },
   "keywords": [
     "figma",
     "design-system",
+    "savorai",
     "mobile-ui",
     "ios",
     "android",
