@@ -1,0 +1,14 @@
+{
+  "name": "SaadDesignSystem",
+  "description": "Claude Code plugins for building Figma layouts with Saad's Mobile Design System.",
+  "owner": {
+    "name": "zaltaire"
+  },
+  "plugins": [
+    {
+      "name": "mobile-design-system",
+      "source": "./plugins/mobile-design-system",
+      "description": "Mobile Design System for Figma: product-first component reuse, exact library keys, typography, foundation references, and consistency rules."
+    }
+  ]
+}

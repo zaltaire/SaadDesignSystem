@@ -1,0 +1,15 @@
+{
+  "name": "mobile-design-system",
+  "description": "Mobile Design System for Figma: product-first component reuse, exact library keys, typography, foundation references, and consistency rules.",
+  "version": "1.1.0",
+  "author": {
+    "name": "zaltaire"
+  },
+  "keywords": [
+    "figma",
+    "design-system",
+    "mobile-ui",
+    "ios",
+    "android"
+  ]
+}
