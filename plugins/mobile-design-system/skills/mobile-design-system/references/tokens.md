@@ -1,14 +1,16 @@
 # SavorAI foundations and token reference
 
-**Source of truth:** [SavorAI Design System](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1), page \`SavorAI · Design System\`, Figma file key \`WKuhCJkcZmkX24i4fvvtad\`. Foundation specimen frame: \`20:2\`.
+**Copied-file update:** the active source is now [SavorAI · Design System](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114), file key `kpvPvvOqQtILt4iRYhQqLX`. The collection, styles, and IDs below were recreated and verified in this copy.
+
+**Source of truth:** [SavorAI Design System](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114), page \`SavorAI · Design System\`, Figma file key \`kpvPvvOqQtILt4iRYhQqLX\`. Foundation specimen frame: \`20:2\`.
 
 The values below were read from the live Figma variable collection and text-style registry on 2026-12-11. They are actual local Figma variables/styles, not visual samples.
 
 ## Variable collection
 
 - Collection: \`SavorAI\`
-- Collection ID: \`VariableCollectionId:20:7\`
-- Mode: \`Light\` (mode ID \`20:0\`)
+- Collection ID: \`VariableCollectionId:14:115\`
+- Mode: \`Light\` (mode ID \`14:0\`)
 - Total: 25 variables
 - The collection has **one mode only**. Do not treat the system as having Dark Mode or a Light/Dark theme switch.
 - Color variables use scoped fills/text/strokes; spacing uses \`GAP\`; radii use \`CORNER_RADIUS\`. Keep those scopes intact.
@@ -18,18 +20,18 @@ The values below were read from the live Figma variable collection and text-styl
 
 | Variable | Hex | Intended use | Figma variable ID | Scope |
 |---|---|---|---|---|
-| \`color/canvas\` | \`#F6F3EC\` | Warm cream page/app canvas | \`VariableID:20:8\` | \`FRAME_FILL, SHAPE_FILL\` |
-| \`color/surface\` | \`#FFFFFF\` | Cards, fields, focused content surfaces | \`VariableID:20:9\` | \`FRAME_FILL, SHAPE_FILL\` |
-| \`color/surface/subtle\` | \`#FCF2C9\` | Soft warm highlight surface | \`VariableID:20:10\` | \`FRAME_FILL, SHAPE_FILL\` |
-| \`color/ink\` | \`#26362B\` | Primary text and dark action surfaces | \`VariableID:20:11\` | \`TEXT_FILL\` |
-| \`color/text/secondary\` | \`#6E786B\` | Supporting text, metadata, placeholders | \`VariableID:20:12\` | \`TEXT_FILL\` |
-| \`color/brand/primary\` | \`#F8D247\` | Saffron primary action and highlight | \`VariableID:20:13\` | \`FRAME_FILL, SHAPE_FILL\` |
-| \`color/brand/soft\` | \`#FCF2C9\` | Soft brand background and disabled surface | \`VariableID:20:14\` | \`FRAME_FILL, SHAPE_FILL\` |
-| \`color/sage/soft\` | \`#E8F0E0\` | Pale sage supporting surfaces | \`VariableID:20:15\` | \`FRAME_FILL, SHAPE_FILL\` |
-| \`color/sage/strong\` | \`#526E57\` | Supporting emphasis, active navigation, success-like cues | \`VariableID:20:16\` | \`TEXT_FILL\` |
-| \`color/border/subtle\` | \`#E3DED1\` | Soft strokes, dividers, field outlines | \`VariableID:20:17\` | \`STROKE_COLOR\` |
-| \`color/feedback/warning\` | \`#DE6E40\` | Missing ingredient / warning text and icon fill | \`VariableID:20:18\` | \`SHAPE_FILL, TEXT_FILL\` |
-| \`color/feedback/warning-soft\` | \`#FCEBDE\` | Missing ingredient and warning container surface | \`VariableID:20:19\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/canvas\` | \`#F6F3EC\` | Warm cream page/app canvas | \`VariableID:14:116\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/surface\` | \`#FFFFFF\` | Cards, fields, focused content surfaces | \`VariableID:14:117\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/surface/subtle\` | \`#FCF2C9\` | Soft warm highlight surface | \`VariableID:14:118\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/ink\` | \`#26362B\` | Primary text and dark action surfaces | \`VariableID:14:119\` | \`TEXT_FILL\` |
+| \`color/text/secondary\` | \`#6E786B\` | Supporting text, metadata, placeholders | \`VariableID:14:120\` | \`TEXT_FILL\` |
+| \`color/brand/primary\` | \`#F8D247\` | Saffron primary action and highlight | \`VariableID:14:121\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/brand/soft\` | \`#FCF2C9\` | Soft brand background and disabled surface | \`VariableID:14:122\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/sage/soft\` | \`#E8F0E0\` | Pale sage supporting surfaces | \`VariableID:14:123\` | \`FRAME_FILL, SHAPE_FILL\` |
+| \`color/sage/strong\` | \`#526E57\` | Supporting emphasis, active navigation, success-like cues | \`VariableID:14:124\` | \`TEXT_FILL\` |
+| \`color/border/subtle\` | \`#E3DED1\` | Soft strokes, dividers, field outlines | \`VariableID:14:125\` | \`STROKE_COLOR\` |
+| \`color/feedback/warning\` | \`#DE6E40\` | Missing ingredient / warning text and icon fill | \`VariableID:14:126\` | \`SHAPE_FILL, TEXT_FILL\` |
+| \`color/feedback/warning-soft\` | \`#FCEBDE\` | Missing ingredient and warning container surface | \`VariableID:14:127\` | \`FRAME_FILL, SHAPE_FILL\` |
 
 ### Color usage rules
 
@@ -46,14 +48,14 @@ The system uses a 4 px base rhythm. Variable scopes are \`GAP\`.
 
 | Variable | Value | Figma variable ID |
 |---|---:|---|
-| \`space/1\` | 4 px | \`VariableID:20:20\` |
-| \`space/2\` | 8 px | \`VariableID:20:21\` |
-| \`space/3\` | 12 px | \`VariableID:20:22\` |
-| \`space/4\` | 16 px | \`VariableID:20:23\` |
-| \`space/6\` | 24 px | \`VariableID:20:24\` |
-| \`space/8\` | 32 px | \`VariableID:20:25\` |
-| \`space/10\` | 40 px | \`VariableID:20:26\` |
-| \`space/12\` | 48 px | \`VariableID:20:27\` |
+| \`space/1\` | 4 px | \`VariableID:14:128\` |
+| \`space/2\` | 8 px | \`VariableID:14:129\` |
+| \`space/3\` | 12 px | \`VariableID:14:130\` |
+| \`space/4\` | 16 px | \`VariableID:14:131\` |
+| \`space/6\` | 24 px | \`VariableID:14:132\` |
+| \`space/8\` | 32 px | \`VariableID:14:133\` |
+| \`space/10\` | 40 px | \`VariableID:14:134\` |
+| \`space/12\` | 48 px | \`VariableID:14:135\` |
 
 Use the nearest documented spacing variable for Auto Layout gaps and padding. Do not introduce undocumented values to compensate for poor layout.
 
@@ -63,11 +65,11 @@ Variable scopes are \`CORNER_RADIUS\`.
 
 | Variable | Value | Figma variable ID | Typical SavorAI use |
 |---|---:|---|---|
-| \`radius/sm\` | 8 px | \`VariableID:20:28\` | Small control details |
-| \`radius/md\` | 12 px | \`VariableID:20:29\` | Fields and compact surfaces |
-| \`radius/card\` | 16 px | \`VariableID:20:30\` | Cards and larger containers |
-| \`radius/pill\` | 24 px | \`VariableID:20:31\` | Primary buttons and pill controls |
-| \`radius/full\` | 999 px | \`VariableID:20:32\` | Fully rounded/circular surfaces |
+| \`radius/sm\` | 8 px | \`VariableID:14:136\` | Small control details |
+| \`radius/md\` | 12 px | \`VariableID:14:137\` | Fields and compact surfaces |
+| \`radius/card\` | 16 px | \`VariableID:14:138\` | Cards and larger containers |
+| \`radius/pill\` | 24 px | \`VariableID:14:139\` | Primary buttons and pill controls |
+| \`radius/full\` | 999 px | \`VariableID:14:140\` | Fully rounded/circular surfaces |
 
 Prefer the radius already used by the relevant component master. Do not override an instance to make it visually approximate a different component.
 
@@ -77,14 +79,14 @@ Typeface: **Inter**. All eight styles are registered Figma text styles in the lo
 
 | Text style | Font | Size | Line height | Letter spacing | Text style ID |
 |---|---|---:|---:|---:|---|
-| \`display/large\` | Bold | 32 px | 40 px | 0 px | \`S:3f8f8f30c4830885e3034b2868bd7663c16a84b4,\` |
-| \`heading/large\` | Bold | 24 px | 32 px | 0 px | \`S:9fabb80bdb864630e73d1a8502ef05ece56dc0b3,\` |
-| \`heading/medium\` | Bold | 18 px | 26 px | 0 px | \`S:4245be50343139e4c77624dd886dc8ccf848a882,\` |
-| \`body/primary\` | Regular | 14 px | 20 px | 0 px | \`S:67facaa0f9e54575a7a2be12947516ce4fca439d,\` |
-| \`body/secondary\` | Regular | 12 px | 18 px | 0 px | \`S:d5179b42297da3903d47aa6127c9aa55856da88e,\` |
-| \`label/eyebrow\` | Semi Bold | 11 px | 16 px | 0 px | \`S:887a9e007a36a818e9eb6b03432c32792ef57f5e,\` |
-| \`button/label\` | Semi Bold | 15 px | 20 px | 0 px | \`S:1d0d77628923599651ef8ddbaaf0ad5e6709a557,\` |
-| \`metric/large\` | Bold | 24 px | 30 px | 0 px | \`S:e78ed211195abb073bf888f517b3415dd988bf11,\` |
+| \`display/large\` | Bold | 32 px | 40 px | 0 px | \`S:3da952824068854b714188999927dcab6a27df55,\` |
+| \`heading/large\` | Bold | 24 px | 32 px | 0 px | \`S:89215bc5497bc2a7cd34a15660261ad8f1b10205,\` |
+| \`heading/medium\` | Bold | 18 px | 26 px | 0 px | \`S:ea15ff7d2cb8a54a40bfdbf2af5de3ce37f9adaf,\` |
+| \`body/primary\` | Regular | 14 px | 20 px | 0 px | \`S:06ff56b5f375c9f56e5fa3f1efd0016a22daf13c,\` |
+| \`body/secondary\` | Regular | 12 px | 18 px | 0 px | \`S:42002a7cca3525fc5d8e930864040d1574d51707,\` |
+| \`label/eyebrow\` | Semi Bold | 11 px | 16 px | 0 px | \`S:7634621f508a888d7cd179542e7d2d8dc5d99e5d,\` |
+| \`button/label\` | Semi Bold | 15 px | 20 px | 0 px | \`S:aadaa240c20cbdc5917edeaaec93f9558bf8ada4,\` |
+| \`metric/large\` | Bold | 24 px | 30 px | 0 px | \`S:48b41dcc0accbae5fea8255127dabd5815513142,\` |
 
 ### Typography usage
 
@@ -115,6 +117,26 @@ Component dimensions below are the values of current local masters, not a requir
 | Bottom Navigation Item | 64 × 54 px | Active/Inactive; label text; current glyph treatment |
 
 Use the component's native Auto Layout and component properties instead of forcing a replacement geometry.
+
+
+## Expanded component geometry in the copied file
+
+| Component | Base dimensions | Editable properties |
+|---|---:|---|
+| Button | 260 × 48 px | Label; Type and State variants |
+| Chip | 112 × 34 px | Label; State variant |
+| Ingredient Row | 335 × 48 px | Ingredient, Quantity; State variant |
+| Status Badge | 112 × 30 px | Label; Tone variant |
+| Bottom Navigation Item | 80 × 60 px | Label; State variant |
+| Segmented Control option | 120 × 40 px | Label; Selection variant |
+| Search Field | 335 × 52 px | Placeholder |
+| Recipe Card | 164 × 190 px | Title, Meta |
+| Nutrition Stat | 80 × 60 px | Value, Label |
+| Cooking Timer | 168 × 168 px | Time, Caption |
+| Alert | 335 × 76 px | Title, Body |
+| Icon Button | 48 × 48 px | Icon |
+
+The component masters and gallery are on the `SavorAI · Design System` page. See `keys.md` for current node IDs and property keys. These are visual components; they do not implement app behavior such as search, countdown, or navigation by themselves.
 
 ## Effects and themes
 
