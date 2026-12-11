@@ -1,58 +1,133 @@
-# Component catalog and library keys
+# SavorAI component catalog and local Figma keys
 
-Source: `FO2RXtdl3vBndETuFVDMEW`, page `Page 1`. Keys were read from the source component/component-set nodes during the 2026-12-11 audit. Re-check the current source before importing if the library has been republished or reorganized.
+**Source of truth:** [SavorAI Design System](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/SaadProject?node-id=0-1) on the \`SavorAI · Design System\` page (\`0:1\`) in file \`WKuhCJkcZmkX24i4fvvtad\`.
 
-## Main component sets
+This is the current SavorAI component inventory. It replaces the retired Mobile Design System library catalog. The components are local to SaadProject and have not been published as a shared library.
 
-| Component set | Parent/group | Node ID | Library key | Variants | Exact variant properties |
-|---|---|---:|---|---:|---|
-| `Button` | Page 1 | `1:944` | `29c624fd9d0fd664821cb1ef0f17c43590718b05` | 162 | `Size=Large/Medium/Small`; `State=Enabled/Pressed/Disabled`; `Type=Primary/Secondary/Teritary`; `Left Icon=True/False`; `Right Icon=True/False`; `Dark Mode=True/False` |
-| `Input` | Page 1 | `1:830` | `9971aaa1d28ffd0cee5572220cd4555078a12844` | 48 | `Type=Textfield/Dropdown`; `Filled=True/False`; `State=Enabled/Pressed/Disabled/Error`; `Dark Mode=True/False`; `Icon=True/False` |
-| `.base/Input` | Page 1 | `1:927` | `683290ff4bd0b84ccea0a19b148e5e28f349cb12` | 2 | `State=One Label/Two Labels` |
-| `.base/Button` | Page 1 | `1:1269` | `e5623a3e69906fcdfcb0e32095d28500ebe50d4b` | 3 | `Size=Large/Medium/Small` |
-| `FAB` | Page 1 | `1:1282` | `5d77d69cc7aabd5a3bc8e054b0d0a1232673b530` | 36 | `Size=Large/Medium`; `Type=Primary/Secondary/Teritary`; `State=Enabled/Pressed/Disabled`; `Dark Mode=True/False` |
-| `.base/FAB` | Page 1 | `1:1355` | `d72a47f5e91896d528ee3632cd64251ed3ee6d7b` | 2 | `Size=Large/Medium` |
-| `Switch` | Page 1 | `1:1360` | `84ccd5895972bf0b88789edd3d10ca4851dbd54b` | 16 | `System=iOS/Android`; `Dark Mode=True/False`; `State=Enabled/Disabled`; `Value=True/False` |
-| `Keyboard` | Page 1 | `1:1401` | `5696993b69b425a0d3ac0006cc351987e61e09fd` | 8 | `System=iOS/Android`; `Style=Alphabetic/Numeric`; `Dark Mode=True/False` |
-| `Segmented Control` | Page 1 | `1:1944` | `664bff8c0e8fb5a412fbe4c5759c0f9fdc9bc992` | 10 | `Segments=2 Segments/3 Segments`; `Active Segment=Left/Middle/Right`; `Dark Mode=True/False` |
-| `Top App Bar` | Page 1 | `1:1973` | `9f72b960f59974606058c3357d0cd16081987f98` | 6 | `System=iOS/Android`; `Style=Default/Modal`; `Dark Mode=True/False` |
-| `Navigation Bar` | Page 1 | `1:1995` | `d28c2874b1f915a98b6b974f129b4b2092a23a4c` | 2 | `Dark Mode=True/False` |
-| `Tab Bar + Home Indictator` | Page 1 | `1:2002` | `492a27cbf5250ffdc14566784eb15329b3df8296` | 2 | `Dark Mode=True/False` |
-| `Home Indicator` | Page 1 | `1:2008` | `842f87086026ef490f60735500e4b224fb1af5b0` | 2 | `Property 1=Light/Dark` |
-| `Status Bar` | Page 1 | `1:2013` | `ee8cd216388ea9e34e6dcf07dfa5e5087dc1c5a4` | 2 | `Dark Mode=True/False` |
-| `Tab Bar` | Page 1 | `1:2033` | `620a710f3b7e1ed1c53d4f879bde1a8e87719aaf` | 6 | `Tabs=3 Tabs/4 Tabs/5 Tabs`; `Dark Mode=True/False` |
-| `Bottom Navigation` | Page 1 | `1:2079` | `a18806639b4b898d0b7da54b8924065fe222d00e` | 6 | `Tabs=3 Tabs/4 Tabs/5 Tabs`; `Dark Mode=True/False` |
-| `Status Bar` | Page 1 | `1:2125` | `cc04730c6f62ad0156e05ec044e9a2c4c21cdcb5` | 2 | `Dark Mode=True/False` |
-| `Tabs` | Page 1 | `1:2134` | `3578cd7103f1c630ccf2d0790b73b0b89b6aceea` | 20 | `Tabs=2 Tabs/3 Tabs`; `Style=Icons Only/Text Only`; `Active Tab=First/Second/Third`; `Dark Mode=True/False` |
-| `List Cell` | Page 1 | `1:2201` | `4ca68f9217d9e640dd23ef48425999f0882e2049` | 2 | `Dark Mode=True/False` |
+## Component sets
 
-## Nested component sets
+| Component set | Node ID | Component key | Variants | Exact variant properties |
+|---|---:|---|---:|---|
+| \`Button\` | \`22:38\` | \`1a3c9e450f38e70abf0feaca595aa97b15d88e4c\` | 4 | \`Type=Primary/Secondary\`; \`State=Enabled/Disabled\` |
+| \`Chip\` | \`22:43\` | \`18a7c56c03f2fe5ac10e4955172df444538e9d27\` | 2 | \`State=Selected/Unselected\` |
+| \`Ingredient Row\` | \`23:43\` | \`cc956fd87581fa8fd5f23ac2dcc08a7ff864d74c\` | 2 | \`State=Unchecked/Checked\` |
+| \`Bottom Navigation Item\` | \`23:64\` | \`5208b329c0e2dca38edf00bf8ab9488c5275e528\` | 2 | \`State=Active/Inactive\` |
 
-| Component set | Parent/group | Node ID | Library key | Variants | Exact properties |
-|---|---|---:|---|---:|---|
-| `24p/Radio Button` | `Components/Icons` | `1:578` | `6947eaca500dac77943b53706e69e2fd5586f365` | 2 | `Value=False/True` |
-| `Left Element` | `Components/Light/System/iOS` | `1:594` | `356dac57dd6b990630b99d23086507b1e5968d0e` | 2 | `Style=Icon/Icon + Action` |
-| `Right Element` | `Components/Light/System/iOS` | `1:601` | `16fd989eeb650fa088aef6081c883cfb118f685e` | 3 | `Style=Action/Button/Icon + Icon` |
-| `Top App Bar` | `Components/Light/System/Android` | `1:621` | `25aa01eb3936284d7af91c33a5185fc12b98f5fd` | 3 | `Style=Action/Button/Icon + Icon` |
-| `Left Element` | `Components/Light/List Cell` | `1:634` | `b42945c1beed15cfd7c652df23090a664f9ff14d` | 4 | `Icon=True/False`; `Content=Title/Title + Description` |
-| `Right Element` | `Components/Light/List Cell` | `1:651` | `7bc94f0c23a52452d40bde70440ec8dec052128a` | 4 | `Content=Icon/Switch/Value/Value + Icon` |
-| `Left Element` | `Components/Dark/List Cell` | `1:681` | `20049e014f732167dafc6018732b333d390aad8d` | 4 | `Icon=True/False`; `Content=Title/Title + Description` |
-| `Right Elements` | `Components/Dark/List Cell` | `1:692` | `463f0fcb46a263c778c148571e85eb74bba06816` | 4 | `Content=Icon/Switch/Value/Value + Icon` |
-| `Top App Bar` | `Components/Dark/System/Android` | `1:718` | `b9cd964ffb421fdca00c8a9a52d2eba8c4fa1a9d` | 3 | `Style=Action/Button/Icon + Icon` |
-| `Left Element` | `Components/Dark/System/iOS` | `1:736` | `2f32f2fb20ed2f15026b13c5cb2c80149e47ab3d` | 2 | `Style=Icon/Icon + Action` |
-| `Right Element` | `Components/Dark/System/iOS` | `1:741` | `a89ca6c2255260d6eb9c7c359bbe6b493891ccd7` | 3 | `Style=Action/Button/Icon + Icon` |
+### Button variants
 
-## Importing and selecting
+| Variant node ID | Exact variant name | Size |
+|---|---|---:|
+| \`22:30\` | \`Type=Primary, State=Enabled\` | 260 × 48 px |
+| \`22:32\` | \`Type=Primary, State=Disabled\` | 260 × 48 px |
+| \`22:34\` | \`Type=Secondary, State=Enabled\` | 260 × 48 px |
+| \`22:36\` | \`Type=Secondary, State=Disabled\` | 260 × 48 px |
 
-- For a component set, import by the exact set key, then select a child variant by its exact property values. Do not approximate a variant name.
-- For a standalone component, import by its component key and instantiate the component.
-- For icons, use the keys in `icons.md` and keep their original size.
-- Prefer the actual imported instance over a new frame that imitates it.
-- When the Figma tool exposes a library search function, search by the exact component name and confirm that the returned key matches this catalog before use.
+Text property: \`Label#22:16\` (default: \`Button\`).
 
-## Source spelling and maintenance notes
+Use Primary for the one highest-emphasis action in the screen. Use Secondary for supporting or reversible actions. There are no Pressed, Hover, or Focus variants in this set.
 
-- `Teritary` is the exact source value for Button and FAB type variants. Preserve the spelling in Figma API calls; do not silently change it to `Tertiary`.
-- `Tab Bar + Home Indictator` is the exact source component-set name and contains the source spelling `Indictator`.
-- There are two component sets named `Status Bar` (`1:2013` and `1:2125`). Use their node IDs and keys to distinguish them; do not guess platform from the shared name alone.
-- Keys are tied to the published source component. If a source component is republished or replaced, re-read the key and refresh this file.
+### Chip variants
+
+| Variant node ID | Exact variant name | Size |
+|---|---|---:|
+| \`22:39\` | \`State=Selected\` | 112 × 34 px |
+| \`22:41\` | \`State=Unselected\` | 112 × 34 px |
+
+Text property: \`Label#22:21\` (default: \`Chip\`).
+
+Use for dietary filters, allergies, cuisine preferences, and compact option groups. Do not use as a substitute for a full-width action.
+
+### Ingredient Row variants
+
+| Variant node ID | Exact variant name | Size |
+|---|---|---:|
+| \`23:34\` | \`State=Unchecked\` | 335 × 44 px |
+| \`23:38\` | \`State=Checked\` | 335 × 44 px |
+
+Text properties:
+- \`Ingredient#23:16\` (default: \`Ingredient\`)
+- \`Quantity#23:19\` (default: \`1 item\`)
+
+Use for recipe-ingredient checklists and shopping-list items. Preserve the checked/unchecked state rather than manually recoloring a row.
+
+### Bottom Navigation Item variants
+
+| Variant node ID | Exact variant name | Size |
+|---|---|---:|
+| \`23:58\` | \`State=Active\` | 64 × 54 px |
+| \`23:61\` | \`State=Inactive\` | 64 × 54 px |
+
+Text property: \`Label#23:31\` (default: \`Home\`).
+
+This is one navigation destination item, not a complete bottom-navigation container. The icon is currently a text-glyph treatment; there is no icon-swap property.
+
+## Standalone components
+
+| Component | Node ID | Component key | Base dimensions | Exposed text properties |
+|---|---:|---|---:|---|
+| \`Input Field\` | \`23:44\` | \`aa39e8844fc2b7c3fffbc0cbd0cecc18a6198117\` | 335 × 67.4 px | \`Label#23:22\`, \`Placeholder#23:23\` |
+| \`Recipe Card\` | \`23:47\` | \`d51b6a4e95d40df80ea8c642bb67eb880b61c9ee\` | 164 × 190 px | \`Title#23:24\`, \`Meta#23:25\` |
+| \`Nutrition Stat\` | \`23:51\` | \`67c5450eaeaa9c8079f38b3f2539dd4b457fadf5\` | 67 × 48 px | \`Value#23:26\`, \`Label#23:27\` |
+| \`Cooking Timer\` | \`23:54\` | \`fe290a5408ed74b73a7eca19f4f656f1bc01ace7\` | 168 × 168 px | \`Time#23:28\` |
+
+### Component guidance
+
+- **Input Field:** labeled ingredient entry/search field. Set its label and a useful example placeholder. It is a single base component; do not invent size or state variants.
+- **Recipe Card:** image-led card with a 164 × 118 px image region and editable title/meta. Use for recipe suggestions and saved recipes. Do not replace its content image with a screenshot of the whole screen.
+- **Nutrition Stat:** single metric value and short label, e.g. \`460\` / \`KCAL\`, \`38g\` / \`PROTEIN\`.
+- **Cooking Timer:** static visual timer with editable time text. It does not implement a countdown, vibration, voice command, or screen-awake behavior. Those are app/runtime behaviors, not Figma component functionality.
+
+## Component property keys
+
+Pass the exact full property key when setting component text in Figma. Do not strip the generated suffix.
+
+| Component | Property key | Type |
+|---|---|---|
+| Button | \`Label#22:16\` | TEXT |
+| Chip | \`Label#22:21\` | TEXT |
+| Ingredient Row | \`Ingredient#23:16\` | TEXT |
+| Ingredient Row | \`Quantity#23:19\` | TEXT |
+| Input Field | \`Label#23:22\` | TEXT |
+| Input Field | \`Placeholder#23:23\` | TEXT |
+| Recipe Card | \`Title#23:24\` | TEXT |
+| Recipe Card | \`Meta#23:25\` | TEXT |
+| Nutrition Stat | \`Value#23:26\` | TEXT |
+| Nutrition Stat | \`Label#23:27\` | TEXT |
+| Cooking Timer | \`Time#23:28\` | TEXT |
+| Bottom Navigation Item | \`Label#23:31\` | TEXT |
+
+The other component properties are variant axes: \`Type\`, \`State\`. Resolve the exact set/variant before configuring an instance. After calling \`setProperties\`, read back \`componentProperties\` and verify the resolved child text node where needed.
+
+## Selecting an asset in the current SaadProject file
+
+Use the local node IDs, since all components and variables are in the same file:
+
+~~~js
+const buttonSet = await figma.getNodeByIdAsync("22:38");
+if (!buttonSet || buttonSet.type !== "COMPONENT_SET") {
+  throw new Error("SavorAI Button component set is missing");
+}
+
+const primaryEnabled = buttonSet.children.find(
+  node => node.name === "Type=Primary, State=Enabled"
+);
+if (!primaryEnabled) throw new Error("Missing Primary/Enabled Button variant");
+
+const instance = primaryEnabled.createInstance();
+targetFrame.appendChild(instance);
+instance.setProperties({ "Label#22:16": "Generate recipe" });
+
+return { createdNodeIds: [instance.id] };
+~~~
+
+For a different Figma file, these local node IDs are not portable. The component keys above are recorded for identity/reference only; they do not prove that the user has published or enabled the library for external import. Do not silently rebuild these components in another file. Ask whether the user wants to publish the SavorAI library or keep the work in SaadProject.
+
+## Retired references
+
+Do not use the former external catalog:
+- \`FO2RXtdl3vBndETuFVDMEW\`
+- Old \`1:...\` component-set node IDs
+- Old \`29c624...\`, \`9971aa...\`, and other Mobile Design System library keys
+- Old \`Teritary\`, \`Dark Mode\`, or platform-specific variants
+
+Those are not part of the SavorAI component system.
