@@ -9,7 +9,7 @@ Default file: [SaadProject](https://www.figma.com/design/WKuhCJkcZmkX24i4fvvtad/
 | Page | Node ID | Contents |
 |---|---:|---|
 | \`SavorAI · Design System\` | \`0:1\` | Foundation variables, text styles, components, specimen board |
-| \`_service\` | \`3:2\` | \`55 Hand-Drawn Arrows · Source Gallery\` frame (\`3:3\`) |
+| \`_service\` | \`3:2\` | \`the copied file's existing static Flow / Arrow annotations\` frame (\`3:3\`) |
 | \`SavorAI · Mobile Screens\` | \`8:2\` | Product screen board |
 
 The product screen board is \`SavorAI · Product Experience\` (\`8:3\`) and contains the current SavorAI screen frames. Keep the design-system masters and service gallery untouched when adding feature screens.
@@ -105,7 +105,7 @@ A screen code is the lane letter plus sequential step number (A1, A2, B1). Use t
 
 Use the hand-drawn asset rules in \`arrows.md\`:
 
-- Clone one vector per FigJam edge from the \`55 Hand-Drawn Arrows · Source Gallery\` frame on \`_service\`.
+- Clone one vector per FigJam edge from the \`the copied file's existing static Flow / Arrow annotations\` frame on \`_service\`.
 - Default ordinary forward transitions to the simple right-facing arrow; use the left/up/down/diagonal variants only when the actual flow direction requires them.
 - Place the artwork in the 65 px gap between phone frames or in a dedicated open routing gutter.
 - Keep the original black-ink appearance and aspect ratio. Do not recolor, shear, or distort it.
@@ -128,7 +128,7 @@ Use the hand-drawn asset rules in \`arrows.md\`:
 2. \`features/<feature-slug>/brief.md\` exists and links to the FigJam flowchart.
 3. The FigJam node list was read with \`get_figjam\`; screen and transition data match the brief.
 4. The target is SaadProject, or the user has explicitly arranged access to a published SavorAI library in the alternate file.
-5. The \`_service\` page contains \`55 Hand-Drawn Arrows · Source Gallery\`. If missing, restore the user-provided vector assets using \`arrows.md\`.
+5. The \`_service\` page contains \`the copied file's existing static Flow / Arrow annotations\`. If missing, restore the user-provided vector assets using \`arrows.md\`.
 6. Platform expectations, theme, and UI language(s) are recorded in the brief. The SavorAI system currently supports only the documented Light design.
 
 Do not start arranging screens while any required precondition is missing.
