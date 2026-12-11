@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 — 2026-12-11
+
+- Added the `mobile-product-brainstorm` skill with one-question-at-a-time discovery, five-option divergence, assumption testing, approval-gated screen inventory, feature brief output, and editable FigJam flowcharts.
+- Added a brief template and Mermaid/FigJam flow rules with stable screen codes.
+- Extended `mobile-design-system` to consume the approved brief and FigJam flow, arrange one feature per section, and validate screen/connector parity.
+- Added feature-flow layout and connector-cloning references.
+- Inspected the SaadProject destination file. It is blank; documented the required library access and one-time connector setup.
+- Chose native Figma text annotations for section metadata because no Heading or Note/Alert components were available. Kept this exception out of app UI.
+
 ## 1.1.0 — 2026-12-11
 
 - Reworked the skill around the supplied Claude design-skill guide: product-first component selection, short imperative rules, and on-demand reference files.
