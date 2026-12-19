@@ -1,6 +1,6 @@
 ---
 name: saaddesignsystem-design-system
-description: "v2.0.0 — Build and review complete mobile and web Figma feature sections from an approved product brief and linked FigJam flowchart. Uses the SavorAI design system, shared screen codes, ordered lanes, Light/Dark theme pairs using separate semantic collections, and cloned _service arrow assets. Use for flow to design, mobile and web screens, brief-to-Figma implementation, screen sections, design-system components, and feature-flow layouts."
+description: "v2.1.0 — Build and review complete mobile and web Figma feature sections from an approved product brief and linked FigJam flowchart. Uses the SavorAI design system, shared screen codes, ordered lanes, Light/Dark theme pairs using separate semantic collections, and cloned _service arrow assets. Use for flow to design, mobile and web screens, brief-to-Figma implementation, screen sections, design-system components, and feature-flow layouts."
 ---
 
 # SaadDesignSystem — Flow to design
