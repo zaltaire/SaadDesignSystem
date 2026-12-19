@@ -1,6 +1,6 @@
 ---
 name: saaddesignsystem-design-system
-description: "v2.0.0 — Build and review complete mobile and web Figma feature sections from an approved product brief and linked FigJam flowchart. Uses the SavorAI design system, shared screen codes, ordered lanes, light/dark theme pairs when supported, and cloned FigJam connectors. Use for flow to design, mobile and web screens, brief-to-Figma implementation, screen sections, design-system components, and feature-flow layouts."
+description: "v2.0.0 — Build and review complete mobile and web Figma feature sections from an approved product brief and linked FigJam flowchart. Uses the SavorAI design system, shared screen codes, ordered lanes, Light/Dark theme pairs using separate semantic collections, and cloned _service arrow assets. Use for flow to design, mobile and web screens, brief-to-Figma implementation, screen sections, design-system components, and feature-flow layouts."
 ---
 
 # SaadDesignSystem — Flow to design
@@ -68,15 +68,14 @@ Follow [references/feature-flow.md](references/feature-flow.md) exactly:
 
 ### 4. Build themes
 
-The target design system should support Light and Dark semantic modes. Use paired screens only when both modes are genuinely available in the SavorAI variable collection and the brief requests both.
+The Figma plan limits each variable collection to one mode, so Light and Dark use separate semantic collections. The original `SavorAI` collection is Light. The manually duplicated `SavorAI · Dark` collection supplies the Dark semantic colors; spacing and radius remain shared from `SavorAI`. This is a paired-token setup, not an automatic theme switch.
 
-**Current file limitation:** the SavorAI collection `VariableCollectionId:14:115` has only a Light mode. An attempt to add Dark returned `Limited to 1 modes only`, indicating the current Figma plan's mode limit. Do not simulate a Dark mode with manual hex overrides, duplicate collections, or unbound recoloring. If the brief requires Dark while the collection still has one mode, stop before screen construction and tell the user that the file needs a plan supporting multiple variable modes. Light-only work may proceed when the brief explicitly permits it.
-
-When a real Dark mode exists:
+When the brief requests both themes:
 - Clone the same screen structure to create the theme pair.
-- Dark is on the left, Light on the right.
-- Bind all color-bearing properties to semantic variables and set the frame's collection mode. Never hardcode per-screen theme colors.
+- Dark is on the left, Light is on the right.
+- Bind Dark color-bearing properties to `SavorAI · Dark` and Light color-bearing properties to `SavorAI`. Do not hardcode per-screen theme colors.
 - Keep screen codes, names, data, layout, and behavior identical between theme variants unless the brief defines a real theme-specific difference.
+- The Dark component gallery contains detached visual specimens, not reusable Dark component masters. Do not claim those examples are instances of Dark master components.
 
 ### 5. Use the SavorAI component system
 
@@ -92,9 +91,9 @@ When a real Dark mode exists:
 
 ### 6. Add flow arrows
 
-Read `references/arrows.md`. Each FigJam transition becomes exactly one visible Figma connector cloned from the source connector copied from FigJam into the product file. The connector is straight, has the action label, and runs from the source screen's right edge to the destination screen's left edge. It must remain in the gutter and never cross a screen.
+Read `references/arrows.md`. Each FigJam transition becomes exactly one visible vector arrow cloned from the `_service` page's `55 Hand-Drawn Arrows · Source Gallery`. Place it in the gutter, choose an asset with a matching direction, and add the exact action label as separate editable text. These are static vector frames, not native auto-routing connectors.
 
-Do not substitute hand-drawn vectors or invent connector styles. If the source connector is missing, stop and ask the user to copy one connector from FigJam into the product file. Automatic transitions remain unlabeled when the FigJam edge has no label.
+Do not invent new arrow artwork when a suitable source asset exists. If the `_service` library is missing, inspect the file and report the gap. Automatic transitions remain unlabeled when the FigJam edge has no label.
 
 ### 7. Visual QA and handoff
 
@@ -119,8 +118,8 @@ Return the Figma link to both sections, list any screens intentionally limited t
 4. A decision diamond is not a screen.
 5. One feature produces two sections: mobile and web, unless a platform is explicitly excluded.
 6. A screen absent from one platform is marked as platform-exclusive in the brief.
-7. Dark/Light pairs require real semantic modes in the SavorAI collection. No manual fake theme.
-8. One FigJam transition equals one cloned connector. No arrows across screens.
+7. Dark/Light pairs use the separate SavorAI and SavorAI · Dark semantic collections. This is not an automatic variable-mode switch.
+8. One FigJam transition equals one cloned _service vector arrow asset. No arrows across screens.
 9. Data and copy remain consistent across the complete flow.
 10. Preserve existing SavorAI components, tokens, styles, and product screens.
 11. Canvas annotations are not app UI.
