@@ -133,6 +133,32 @@ Resolve the named variable in the \`SavorAI\` collection and bind it to the rele
 Do not bind a variable with an incompatible scope or resolved type. If a property cannot be bound, report the limitation; do not claim the component is token-bound.
 
 
-## Theme-mode status
+## Dark theme collection
 
-The live SavorAI collection currently has only the Light mode. A request to add a Dark mode was rejected by Figma with `Limited to 1 modes only`. This is a plan-level mode limit, not a missing token value. No Dark values have been created or verified. Do not create fake dark-mode variants with raw per-screen colors or a second disconnected collection. Add a true Dark mode to the same collection when the Figma plan supports multiple modes, then define and validate all 12 semantic color values in that mode. Spacing and radius values remain shared across modes.
+Figma's current plan limits each variable collection to one mode. The Dark palette therefore lives in a separate one-mode collection rather than a second mode inside `SavorAI`.
+
+- Collection: `SavorAI · Dark`
+- Collection ID: `VariableCollectionId:32:327`
+- Mode: `Dark`
+- Variables: 12 semantic color variables
+- Dark foundations canvas: `32:340`
+- Dark component specimen canvas: `32:438`
+- Dark specimen instances are detached visual references, not reusable Dark component masters.
+- Spacing and radius remain shared from the original `SavorAI` collection.
+
+| Variable | Dark hex | Figma variable ID |
+|---|---|---|
+| `color/canvas` | `#171C18` | `VariableID:32:328` |
+| `color/surface` | `#222923` | `VariableID:32:329` |
+| `color/surface/subtle` | `#2F382D` | `VariableID:32:330` |
+| `color/ink` | `#F4F1E6` | `VariableID:32:331` |
+| `color/text/secondary` | `#B5BDAD` | `VariableID:32:332` |
+| `color/brand/primary` | `#F8D247` | `VariableID:32:333` |
+| `color/brand/soft` | `#5A4D22` | `VariableID:32:334` |
+| `color/sage/soft` | `#334637` | `VariableID:32:335` |
+| `color/sage/strong` | `#A8C49C` | `VariableID:32:336` |
+| `color/border/subtle` | `#475044` | `VariableID:32:337` |
+| `color/feedback/warning` | `#F1865A` | `VariableID:32:338` |
+| `color/feedback/warning-soft` | `#4A3028` | `VariableID:32:339` |
+
+This setup supports manually authored Light/Dark screen pairs by binding each screen to the appropriate collection. It is not an automatic theme switch: do not use mode switching APIs to swap between these collections, and do not claim that the two palettes are modes of one collection.
