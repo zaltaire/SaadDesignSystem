@@ -1,14 +1,12 @@
 {
   "name": "SaadDesignSystem",
-  "description": "Claude Code plugin for product brainstorming, FigJam screen flows, SavorAI design tokens and reusable mobile components, and hand-drawn flow arrows.",
-  "owner": {
-    "name": "zaltaire"
-  },
+  "description": "Claude Code plugin marketplace for a modular four-skill product-to-design workflow.",
+  "owner": { "name": "zaltaire" },
   "plugins": [
     {
-      "name": "mobile-design-system",
-      "source": "./plugins/mobile-design-system",
-      "description": "Includes mobile-product-brainstorm (idea to brief and FigJam flow) and mobile-design-system (approved flow to mobile Figma screens using the SavorAI design system and 55-arrow gallery)."
+      "name": "saaddesignsystem",
+      "source": "./plugins/saaddesignsystem",
+      "description": "Four independently invocable skills: product-brainstorming, grilling, idea-to-flow, and saaddesignsystem-design-system."
     }
   ]
 }
