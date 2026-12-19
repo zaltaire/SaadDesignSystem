@@ -45,13 +45,14 @@ Note: use the system's notification/Alert component below the screen, width 320 
 
 ## Themes
 
-When the brief requests both themes and the SavorAI collection contains real Light and Dark modes:
-- Dark screen is on the left; Light screen is a clone on the right.
+When the brief requests both themes:
+- Dark screen is on the left; Light screen is on the right.
 - Use the same screen code and name with distinct theme suffixes in frame names.
-- Set the corresponding collection mode on each frame. Bind fills, strokes, and text colors to semantic variables.
+- Bind Dark color paints to the separate `SavorAI · Dark` collection and Light color paints to the `SavorAI` collection. These are two independent one-mode collections, not two modes in one collection.
+- Spacing and radius remain shared from the original `SavorAI` collection.
 - Keep structure and content identical unless the brief requires an explicit difference.
 
-Current limitation: the copied SavorAI collection has Light only. The attempt to add Dark was rejected by Figma with `Limited to 1 modes only`. Do not create theme pairs until the Figma file can support a second variable mode. Do not imitate dark mode with local hex overrides.
+The current Figma plan allows only one mode per collection. Dark is therefore represented by a separate semantic color collection and a duplicated foundations/component-specimen canvas section. Do not call this an automatic theme switch or attempt to use `setExplicitVariableModeForCollection` to switch between the two palettes. The Dark specimen copies are visual references; they are detached examples, not published reusable Dark component masters. When constructing Dark screens, bind their color-bearing properties to the Dark collection and preserve the documented component geometry and behavior.
 
 When the brief requests one theme, place the note to the right of the screen rather than building a theme pair.
 
@@ -80,7 +81,7 @@ Use the theme suffix that actually exists. Do not label a frame Dark if it is no
 
 ## Transition annotations
 
-Every transition is a cloned Figma Connector from the source connector copied from FigJam into the product file. Connectors are straight, visible, and live in the gutter. They must never cross a screen. Each user-action connector has its exact FigJam action label; automatic system transitions remain unlabeled. See `arrows.md`.
+Every transition uses one cloned vector arrow asset from the `_service` page's `55 Hand-Drawn Arrows · Source Gallery`. Place it in the gutter, keep its direction consistent with FigJam, and add the exact FigJam action as a separate editable label. These are static vector frames, not auto-routing connectors. Automatic system transitions remain unlabeled. See `arrows.md`.
 
 ## Final section checks
 
@@ -90,8 +91,8 @@ Every transition is a cloned Figma Connector from the source connector copied fr
 - Branches occupy their own rows.
 - Every screen has a code/name label and When line.
 - Every screen has a note beneath it, using the Alert/notification component.
-- Theme pairs use actual variable modes.
-- Connectors and labels are visible, correctly routed, and never cross screens.
+- Theme pairs bind Dark and Light colors to their respective semantic collections; spacing and radius remain shared.
+- Vector arrows and labels are visible, correctly routed, and never cross screens.
 - Product data is consistent across screens.
 - No labels, notes, or connectors overlap.
 - Capture a full-section screenshot for both mobile and web.
