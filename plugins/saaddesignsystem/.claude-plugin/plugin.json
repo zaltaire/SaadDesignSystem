@@ -1,0 +1,21 @@
+{
+  "name": "saaddesignsystem",
+  "description": "Product-to-design workflow for Figma: product brainstorming, decision grilling, approved feature briefs, editable FigJam flows, and SavorAI mobile and web screens.",
+  "version": "1.1.0",
+  "author": {
+    "name": "zaltaire"
+  },
+  "keywords": [
+    "figma",
+    "figjam",
+    "product-discovery",
+    "product-brainstorming",
+    "grilling",
+    "feature-brief",
+    "user-flows",
+    "mobile-ui",
+    "web-ui",
+    "design-system",
+    "savorai"
+  ]
+}
