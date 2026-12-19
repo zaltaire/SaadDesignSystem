@@ -4,7 +4,7 @@
 
 **Source of truth:** [SavorAI Design System](https://www.figma.com/design/kpvPvvOqQtILt4iRYhQqLX/Untitled?node-id=14-114), page \`SavorAI · Design System\`, Figma file key \`kpvPvvOqQtILt4iRYhQqLX\`. Foundation specimen frame: \`14:149\`; component specimen frame: \`15:176\`.
 
-The values below were read from the live Figma variable collection and text-style registry on 2026-12-11. They are actual local Figma variables/styles, not visual samples.
+The values below were read from the live Figma variable collection and text-style registry on 2026-12-19. They are actual local Figma variables/styles, not visual samples.
 
 ## Variable collection
 
