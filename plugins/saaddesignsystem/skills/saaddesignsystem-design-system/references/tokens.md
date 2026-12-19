@@ -101,24 +101,6 @@ Typeface: **Inter**. All eight styles are registered Figma text styles in the lo
 
 For Figma text updates, load the exact font name/style first. Preserve the style registry; do not create a duplicate style with a different name.
 
-## Component geometry references
-
-Component dimensions below are the values of current local masters, not a requirement to stretch every instance:
-
-| Component | Base dimensions | Notes |
-|---|---:|---|
-| Button variants | 260 × 48 px | Primary/Secondary; Enabled/Disabled; text property |
-| Chip variants | 112 × 34 px | Selected/Unselected |
-| Ingredient Row variants | 335 × 44 px | Checked/Unchecked; ingredient and quantity text |
-| Input Field | 335 × 67.4 px | Label + placeholder; base component |
-| Recipe Card | 164 × 190 px | 164 × 118 px image region; title and metadata |
-| Nutrition Stat | 67 × 48 px | Value + label |
-| Cooking Timer | 168 × 168 px | Circular timer face; editable time text |
-| Bottom Navigation Item | 64 × 54 px | Active/Inactive; label text; current glyph treatment |
-
-Use the component's native Auto Layout and component properties instead of forcing a replacement geometry.
-
-
 ## Expanded component geometry in the copied file
 
 | Component | Base dimensions | Editable properties |
